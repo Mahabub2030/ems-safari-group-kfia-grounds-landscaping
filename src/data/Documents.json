@@ -1588,12 +1588,12 @@
       },
       "iqama": {
         "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
+        "downloadUrl": "https://drive.google.com/file/d/1ftBNUedeQfuHgniCNFnzNb8jJaTJsERM/view?usp=sharing",
+        "imgUrl": "https://drive.google.com/file/d/1ftBNUedeQfuHgniCNFnzNb8jJaTJsERM/view?usp=sharing"
       },
       "passport": {
         "docName": "Passport",
-        "downloadUrl": "N/A"
+        "downloadUrl": "https://drive.google.com/file/d/1ftBNUedeQfuHgniCNFnzNb8jJaTJsERM/view?usp=sharing"
       },
       "others": {
         "docName": "Other Document",
@@ -1631,8 +1631,8 @@
       },
       "gacaCertificate": {
         "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
+        "downloadUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing",
+        "imgUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing"
       },
       "joining": {
         "docName": "Joining Document",
@@ -1646,7 +1646,7 @@
       },
       "passport": {
         "docName": "Passport",
-        "downloadUrl": "N/A"
+        "downloadUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing"
       },
       "others": {
         "docName": "Other Document",
@@ -1659,8 +1659,8 @@
       },
       "dacoId": {
         "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
+        "downloadUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing",
+        "imgUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing"
       }
     }
   },
@@ -1684,8 +1684,8 @@
       },
       "gacaCertificate": {
         "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
+        "downloadUrl": "https://drive.google.com/file/d/1iMUdgc-iXzMJmuJhdaqGT41NGadEYzDe/view?usp=sharing",
+        "imgUrl": "https://drive.google.com/file/d/1iMUdgc-iXzMJmuJhdaqGT41NGadEYzDe/view?usp=sharing"
       },
       "joining": {
         "docName": "Joining Document",
@@ -1699,7 +1699,7 @@
       },
       "passport": {
         "docName": "Passport",
-        "downloadUrl": "N/A"
+        "downloadUrl": "https://drive.google.com/file/d/1pRak_YHXtdfv7_rFiuqWDMk31W3ELlTk/view?usp=sharing"
       },
       "others": {
         "docName": "Other Document",
@@ -1839,23 +1839,23 @@
     "docs": {
       "jobOffer": {
         "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
+        "downloadUrl": "N/A"
+
       },
       "gacaCertificate": {
         "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
+        "downloadUrl": "N/A"
+
       },
       "joining": {
         "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
+        "downloadUrl": "N/A"
+
       },
       "iqama": {
         "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
+        "downloadUrl": "N/A"
+
       },
       "passport": {
         "docName": "Passport",
