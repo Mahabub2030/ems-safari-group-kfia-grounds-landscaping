@@ -1,1880 +1,4032 @@
 [
-  {
-    "docId": "DMM-011-0198",
-    "employeeName": "Shoeib Abou Zied Mahmoud Awad",
-    "designation": "Manager - Landscaping",
-    "employeeId": "67621",
-    "nationality": "Egyptian",
-    "iqamaNumber": "2254394725",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://www.dropbox.com/scl/fi/kz8apj3u9ed1oek1u9qvh/401798.pdf?rlkey=hufa8md4668avjdcgzxxau5ho&dl=0",
-        "imgUrl": "https://www.dropbox.com/scl/fi/kz8apj3u9ed1oek1u9qvh/401798.pdf?rlkey=hufa8md4668avjdcgzxxau5ho&dl=0"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://www.dropbox.com/scl/fi/qbyy126wvkigmxhbl8lfs/401798_Passprot.pdf?rlkey=jbcpmth1qugbuk6uui3jkces1&dl=0"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-0230",
-    "employeeName": "Abdullah Aldarweesh",
-    "designation": "Manager - Ground",
-    "employeeId": "67666",
-    "nationality": "Saudi",
-    "iqamaNumber": "1068924107",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/1oOTJwM_685_hUk6ufsa97ZpiUFDvyCFx/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-0453",
-    "employeeName": "Reda Abdelmaged",
-    "designation": "Engineer",
-    "employeeId": "67574",
-    "nationality": "Egyptian",
-    "iqamaNumber": "2503732816",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/1tGQVShqGdXPyRuilLxP2K9d5OieeFVsR/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-6110",
-    "employeeName": "Mohamed Elsayed",
-    "designation": "Engineer",
-    "employeeId": "67608",
-    "nationality": "Egyptian",
-    "iqamaNumber": "2485302786",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1kq1sjNXa6cJ9IOO25-iL0NDY8OCgWFpz/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1kq1sjNXa6cJ9IOO25-iL0NDY8OCgWFpz/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1pFwGpjNejovfBTGp5xDWknaXN-k3pXwm/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/12KM2vdj1Gac5DK9YLjXNtMNp7qacHNu6/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-8010",
-    "employeeName": "Afrazier Nassal",
-    "designation": "Engineer",
-    "employeeId": "68168",
-    "nationality": "Filipino",
-    "iqamaNumber": "2483842916",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1gn5rQN0v_B4uuXVQ04Ei-OreunD40ZeL/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1gn5rQN0v_B4uuXVQ04Ei-OreunD40ZeL/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1HIMrMRT2LZ7lX3rezkH-y3c1bgL5y0IP/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/1xn3RXo6QdbCHA1irUcvPqtxH-wqNvTzf/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-1799",
-    "employeeName": "Alex Garcia Garcia",
-    "designation": "Engineer",
-    "employeeId": "67620",
-    "nationality": "Filipino",
-    "iqamaNumber": "2489688859",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1Pm-pZtoT6C19yztv3TTnPGZpggeId7Cq/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1Pm-pZtoT6C19yztv3TTnPGZpggeId7Cq/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1vpiCk3y2_hytf0wRw0cFyVPYU4rvUpMv/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/1-Gby9DR4aN07LeHamQMykYWDuei8Gsjr/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-1798",
-    "employeeName": "Mohna alkhaldi",
-    "designation": "Administrator",
-    "employeeId": "67524",
-    "nationality": "Saudi",
-    "iqamaNumber": "1092119575",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/1MeZ6lZhu1vGMQYtiep8r7_CJHUqLGTmw/view?usp=sharing"
-      },
-      "Cv": {
-        "docName": "CV",
-        "downloadUrl": "https://drive.google.com/file/d/1FlleXlu6GBzKg9VPiVZL6KBTiXVDUvGE/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-4179",
-    "employeeName": "Sher Shah",
-    "designation": "Administrator",
-    "employeeId": "65947",
-    "nationality": "Pakistani",
-    "iqamaNumber": "2443400342",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://www.dropbox.com/scl/fi/69shj9bcr2qvevd8477yx/401785_passprot.pdf?rlkey=qdyi9qkrx5n4pxk9v1m29r7qo&dl=0"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "Cv": {
-        "docName": "CV",
-        "downloadUrl": "https://drive.google.com/file/d/1m71acNx6uL6aMWQ22Cx6GRo21-Sq6z4E/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-1355",
-    "employeeName": "Eman AlNasser",
-    "designation": "Administrator",
-    "employeeId": "67712",
-    "nationality": "Saudi",
-    "iqamaNumber": "1063800229",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "Cv": {
-        "docName": "CV",
-        "downloadUrl": "https://drive.google.com/file/d/1-dcLxESUM5h-EsFwec-Dpy2ZS5y9ZcBC/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-0266",
-    "employeeName": "Mahabub Alam",
-    "designation": "Administrator",
-    "employeeId": "67592",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2515496525",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1gwqWGrAHIWnHgXgi53kO5AC-VSO13WIW/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1gwqWGrAHIWnHgXgi53kO5AC-VSO13WIW/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1JBXBSNvJ9I5N7Co3ny8_NiuQrB6aBorh/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1JBXBSNvJ9I5N7Co3ny8_NiuQrB6aBorh/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1_XW3ZC-252Zs5e2hDQTp5vGYQ5iBFRrF/view?usp=sharing"
-      },
-      "Cv": {
-        "docName": "CV",
-        "downloadUrl": "https://drive.google.com/file/d/1-dcLxESUM5h-EsFwec-Dpy2ZS5y9ZcBC/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "https://drive.google.com/file/d/1tCzCikb8ic5AhNAyx_fBrV4ZLnUM8X_P/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1tCzCikb8ic5AhNAyx_fBrV4ZLnUM8X_P/view?usp=sharing"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-1360",
-    "employeeName": "Moneer Abdulhadi M Al Nasser",
-    "designation": "Safety Supervisor",
-    "employeeId": "67941",
-    "nationality": "Saudi",
-    "iqamaNumber": "1010625711",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Administrative / Management",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "Cv": {
-        "docName": "CV",
-        "downloadUrl": "https://drive.google.com/file/d/1f6XwKGB9WWQzZTGQ_rNp-ZBK3gW6Zzq9/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-010-9406",
-    "employeeName": "Assauduzamman",
-    "designation": "Supervisor",
-    "employeeId": "65959",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2237075912",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1L9u_INTiVAKTuE3aeYS9cSVWjwG2ag9K/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1L9u_INTiVAKTuE3aeYS9cSVWjwG2ag9K/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1yIKcEkpVzHNZuGkRFEmVTNMFbHlMbJLO/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1yIKcEkpVzHNZuGkRFEmVTNMFbHlMbJLO/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1ufiqOOw2ie-gnfyutPocow0kZx2seHo-/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/1ufiqOOw2ie-gnfyutPocow0kZx2seHo-/view?usp=sharing"
-      },
-      "Cv": {
-        "docName": "CV",
-        "downloadUrl": "https://drive.google.com/file/d/1ufiqOOw2ie-gnfyutPocow0kZx2seHo-/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "https://drive.google.com/file/d/1O5zQQN5_Y8inY1jnsrMzyMbgWnwYHTnU/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1O5zQQN5_Y8inY1jnsrMzyMbgWnwYHTnU/view?usp=sharing"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-6938",
-    "employeeName": "Muhammad Wasid Sayed",
-    "designation": "Technician",
-    "employeeId": "68569",
-    "nationality": "Indian",
-    "iqamaNumber": "2383739907",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1I_UPPRLhlBAuByfkDNZmpQWb1cW0URjL/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1I_UPPRLhlBAuByfkDNZmpQWb1cW0URjL/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1e-vYzDcFgGVQ-WyXSZHNqFN9TpmvQvIV/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1e-vYzDcFgGVQ-WyXSZHNqFN9TpmvQvIV/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1e-vYzDcFgGVQ-WyXSZHNqFN9TpmvQvIV/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/1ujwMv40yFhIMAq2CN7Jz9552fiVq73Tg/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "0",
-    "employeeName": "MD Sohag",
-    "designation": "labor",
-    "employeeId": "67490",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2523266126",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1zVK_wefUwsQgdFCUjHQr9B8C-j1AUgP_/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1zVK_wefUwsQgdFCUjHQr9B8C-j1AUgP_/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "https://drive.google.com/file/d/1P0tT_o5zEy1O4MZPl1eWU2YiQtxaPMFI/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1P0tT_o5zEy1O4MZPl1eWU2YiQtxaPMFI/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": ""
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "",
-        "imgUrl": ""
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "https://drive.google.com/file/d/1zVK_wefUwsQgdFCUjHQr9B8C-j1AUgP_/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1zVK_wefUwsQgdFCUjHQr9B8C-j1AUgP_/view?usp=sharing"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-7040",
-    "employeeName": "MOHAMMED MUSLIM",
-    "designation": "labor",
-    "employeeId": "68576",
-    "nationality": "Indian",
-    "iqamaNumber": "2255145613",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1ZngDzQ9X53xidX2ynJQQickNZqQLmW26/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1ZngDzQ9X53xidX2ynJQQickNZqQLmW26/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1tyfQubM3a_plXYUsx3f2lebVVOpDJnid/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "N/A",
-    "employeeName": "Shahbaz Khan Banaras Khan",
-    "designation": "labor",
-    "employeeId": "68543",
-    "nationality": "Pakistani",
-    "iqamaNumber": "2345076778",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1PEsfRpUZLkY-QgcSjDaYu5C1o7AQJnRQ/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1PEsfRpUZLkY-QgcSjDaYu5C1o7AQJnRQ/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1S4__a_ccCWfoHOUD0XusgMxZboChMU5i/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1S4__a_ccCWfoHOUD0XusgMxZboChMU5i/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1qiml6I4CmbN7eXJHKbqrLC8RFOf9tTeN/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1qiml6I4CmbN7eXJHKbqrLC8RFOf9tTeN/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "N/A",
-    "employeeName": "Coyle Kay",
-    "designation": "labor",
-    "employeeId": "68544",
-    "nationality": "Nepali",
-    "iqamaNumber": "2396566198",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1OzKfhRD668iCfygBTomFpVDkFOWFhFX5/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1OzKfhRD668iCfygBTomFpVDkFOWFhFX5/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1OzKfhRD668iCfygBTomFpVDkFOWFhFX5/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "N/A",
-    "employeeName": "MAZIBUR RAHMAN",
-    "designation": "labor",
-    "employeeId": "68560",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2495728608",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "https://drive.google.com/file/d/18rO90j2fgk5pi7iAv9XqfM9Dob1EeQ_9/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1CbwRfy1jYCjJ2ByhGGUH2Kp4EgQwQy00/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "N/A",
-    "employeeName": "ASHARFUL ISLAM",
-    "designation": "labor",
-    "employeeId": "68570",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2547721387",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://www.dropbox.com/scl/fi/a8ho4uex26e6x3mjyofzi/412432_Passprot.pdf?rlkey=tai1jx1phzn5or7fa3ew988wj&dl=0"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "N/A",
-    "employeeName": "Rafiq Robiul",
-    "designation": "labor",
-    "employeeId": "68555",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2556727580",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1E7fTw1X3F3U-Xo-LFBYrzKEDPAfqjsOQ/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-0283",
-    "employeeName": "Mahadi Hassan",
-    "designation": "Technician",
-    "employeeId": "68103",
-    "nationality": "Saudi",
-    "iqamaNumber": "1114777830",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/11a4hbFbqt5RdeF9aFKHYXOwJhOo0xsOX/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "https://drive.google.com/file/d/11a4hbFbqt5RdeF9aFKHYXOwJhOo0xsOX/view?usp=sharing"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-0522",
-    "employeeName": "ZAKEER HUSSAIN",
-    "designation": "Technician",
-    "employeeId": "65960",
-    "nationality": "Indian",
-    "iqamaNumber": "2397587276",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1GoVJZ0Vb-7LX4ZSqFPwL4KUCZgu8CUZ4/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1GoVJZ0Vb-7LX4ZSqFPwL4KUCZgu8CUZ4/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/182xsBzQfAxSPsFTjeUUJqZGGdevKy0NS/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/182xsBzQfAxSPsFTjeUUJqZGGdevKy0NS/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1TzNEj1uYJTthHJvP8lt0DYAYLLTmatq3/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-0510",
-    "employeeName": "Mohammad Aslam Mohammad Juhar",
-    "designation": "Technician",
-    "employeeId": "67728",
-    "nationality": "Indian",
-    "iqamaNumber": "2338250380",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1yBEMyntbe7lsGLwH7Vufn_xW_Ej58o2Q/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1yBEMyntbe7lsGLwH7Vufn_xW_Ej58o2Q/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "https://drive.google.com/file/d/13W05QiyggSyIlmAC6ZsbiupcVoss7gLg/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/13W05QiyggSyIlmAC6ZsbiupcVoss7gLg/view?usp=sharing"
-      }
-    }
-  },
-  {
-    "docId": "N/A",
-    "employeeName": "Julio Jr Corpuz Doria",
-    "designation": "Technician",
-    "employeeId": "67723",
-    "nationality": "Filipino",
-    "iqamaNumber": "2272779600",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1hxSAx7i51GsDiRakWUzSe_CyWosJjiWc/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1hxSAx7i51GsDiRakWUzSe_CyWosJjiWc/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://www.dropbox.com/scl/fi/q1t1vrs403ieyz32nj794/401787_Passprot.pdf?rlkey=ddvnaecv2zxx39u2vq9v6juud&dl=0",
-        "imgUrl": "https://www.dropbox.com/scl/fi/q1t1vrs403ieyz32nj794/401787_Passprot.pdf?rlkey=ddvnaecv2zxx39u2vq9v6juud&dl=0"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "https://drive.google.com/file/d/19Lc4wtc_uG5AoyuBbI57JtfUTW1DzTer/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/19Lc4wtc_uG5AoyuBbI57JtfUTW1DzTer/view?usp=sharing"
-      }
-    }
-  },
-  {
-    "docId": "DMM-010-9675",
-    "employeeName": "MOHAMMAD LUQMAN",
-    "designation": "Technician",
-    "employeeId": "65651",
-    "nationality": "Indian",
-    "iqamaNumber": "2268099096",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/15YrOAcf8y-44CsFTLNuDzCtRJ-LuKw-b/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/15YrOAcf8y-44CsFTLNuDzCtRJ-LuKw-b/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/116WU2janfj2I110ynN4TuRh6pKiLs9wD/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/116WU2janfj2I110ynN4TuRh6pKiLs9wD/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/116WU2janfj2I110ynN4TuRh6pKiLs9wD/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/1sju9EHrJv9_Z4y6P83RCPwfk2hc6nybt/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "https://drive.google.com/file/d/1Xy2LCDGX4ayC7frLpW--Fa4AmHlg9ECt/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1Xy2LCDGX4ayC7frLpW--Fa4AmHlg9ECt/view?usp=sharing"
-      }
-    }
-  },
-  {
-    "docId": "DMM-011-0517",
-    "employeeName": "MOHAMMAD ALAMIN MIAH",
-    "designation": "labor",
-    "employeeId": "65559",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2484839572",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1W9-uaFf9DHsBkzPV_uXi8mULJYzPSaTt/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1W9-uaFf9DHsBkzPV_uXi8mULJYzPSaTt/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1igcJjY4jkl-vX3JIi58QmAmP0j36pk33/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1igcJjY4jkl-vX3JIi58QmAmP0j36pk33/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1igcJjY4jkl-vX3JIi58QmAmP0j36pk33/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "https://drive.google.com/file/d/1igcJjY4jkl-vX3JIi58QmAmP0j36pk33/view?usp=sharing"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-010-9420",
-    "employeeName": "MANNAN PRODHAN",
-    "designation": "labor",
-    "employeeId": "65558",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2495724227",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-012-3208",
-    "employeeName": "Kazi Menhaj Ahmed",
-    "designation": "Supervisor",
-    "employeeId": "29643",
-    "nationality": "Indian",
-    "iqamaNumber": "2150142210",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-010-8410",
-    "employeeName": "Ghulam Qaiser",
-    "designation": "labor",
-    "employeeId": "68503",
-    "nationality": "Pakistani",
-    "iqamaNumber": "2636519080",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "N/A",
-    "employeeName": "MD Jahidur Rahman",
-    "designation": "labor",
-    "employeeId": "68766",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2576353243",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1ftBNUedeQfuHgniCNFnzNb8jJaTJsERM/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1ftBNUedeQfuHgniCNFnzNb8jJaTJsERM/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1ftBNUedeQfuHgniCNFnzNb8jJaTJsERM/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "N/A",
-    "employeeName": "MD Iqbalal Hasan",
-    "designation": "labor",
-    "employeeId": "68763",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2627978048",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing"
-      }
-    }
-  },
-  {
-    "docId": "DMM-012-1766",
-    "employeeName": "Zeeshan Hussain Shah",
-    "designation": "labor",
-    "employeeId": "68753",
-    "nationality": "Pakistani",
-    "iqamaNumber": "2636518140",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1iMUdgc-iXzMJmuJhdaqGT41NGadEYzDe/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1iMUdgc-iXzMJmuJhdaqGT41NGadEYzDe/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1pRak_YHXtdfv7_rFiuqWDMk31W3ELlTk/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "DMM-010-9478",
-    "employeeName": "Saefarz Ahemd",
-    "designation": "labor",
-    "employeeId": "68758",
-    "nationality": "Pakistani",
-    "iqamaNumber": "2637188778",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "N/A",
-    "employeeName": "Ismail Uddin",
-    "designation": "labor",
-    "employeeId": "68785",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2626890988",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "https://drive.google.com/file/d/1umEIupzYDn9QX4ylDUsKiyFpoFu_2gUO/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1umEIupzYDn9QX4ylDUsKiyFpoFu_2gUO/view?usp=sharing"
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A",
-        "imgUrl": "N/A"
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "https://drive.google.com/file/d/1xQhgiSDBeqw5C92_Z8jSPeCozXKtwTuI/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1xQhgiSDBeqw5C92_Z8jSPeCozXKtwTuI/view?usp=sharing"
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "https://drive.google.com/file/d/1xQhgiSDBeqw5C92_Z8jSPeCozXKtwTuI/view?usp=sharing",
-        "imgUrl": "https://drive.google.com/file/d/1xQhgiSDBeqw5C92_Z8jSPeCozXKtwTuI/view?usp=sharing"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
-  },
-  {
-    "docId": "N/A",
-    "employeeName": "MD Suman",
-    "designation": "labor",
-    "employeeId": "68768",
-    "nationality": "Bangladeshi",
-    "iqamaNumber": "2622835896",
-    "refCode": "0",
-    "email": "",
-    "mobile": "",
-    "photoUrl": "",
-    "group": "Irrigation",
-    "docs": {
-      "jobOffer": {
-        "docName": "Job Offer",
-        "downloadUrl": "N/A"
-
-      },
-      "gacaCertificate": {
-        "docName": "GACA Certificate",
-        "downloadUrl": "N/A"
-
-      },
-      "joining": {
-        "docName": "Joining Document",
-        "downloadUrl": "N/A"
-
-      },
-      "iqama": {
-        "docName": "Iqama",
-        "downloadUrl": "N/A"
-
-      },
-      "passport": {
-        "docName": "Passport",
-        "downloadUrl": "N/A"
-      },
-      "others": {
-        "docName": "Other Document",
-        "downloadUrl": "NA"
-      },
-      "aid": {
-        "docName": "A/ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      },
-      "dacoId": {
-        "docName": "DACO ID",
-        "downloadUrl": "NA",
-        "imgUrl": "NA"
-      }
-    }
+ {
+  "docId": "DMM-011-0198",
+  "employeeName": "Shoeib Abou Zied Mahmoud Awad",
+  "designation": "Manager - Landscaping",
+  "employeeId": "67621",
+  "nationality": "Egyptian",
+  "iqamaNumber": "2254394725",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://www.dropbox.com/scl/fi/kz8apj3u9ed1oek1u9qvh/401798.pdf?rlkey=hufa8md4668avjdcgzxxau5ho&dl=0",
+    "imgUrl": "https://www.dropbox.com/scl/fi/kz8apj3u9ed1oek1u9qvh/401798.pdf?rlkey=hufa8md4668avjdcgzxxau5ho&dl=0"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://www.dropbox.com/scl/fi/qbyy126wvkigmxhbl8lfs/401798_Passprot.pdf?rlkey=jbcpmth1qugbuk6uui3jkces1&dl=0"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
   }
+ },
+ {
+  "docId": "DMM-011-0230",
+  "employeeName": "Abdullah Aldarweesh",
+  "designation": "Manager - Ground",
+  "employeeId": "67666",
+  "nationality": "Saudi",
+  "iqamaNumber": "1068924107",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/1oOTJwM_685_hUk6ufsa97ZpiUFDvyCFx/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-0453",
+  "employeeName": "Reda Abdelmaged",
+  "designation": "Engineer",
+  "employeeId": "67574",
+  "nationality": "Egyptian",
+  "iqamaNumber": "2503732816",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/1tGQVShqGdXPyRuilLxP2K9d5OieeFVsR/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-6110",
+  "employeeName": "Mohamed Elsayed",
+  "designation": "Engineer",
+  "employeeId": "67608",
+  "nationality": "Egyptian",
+  "iqamaNumber": "2485302786",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1kq1sjNXa6cJ9IOO25-iL0NDY8OCgWFpz/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1kq1sjNXa6cJ9IOO25-iL0NDY8OCgWFpz/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1pFwGpjNejovfBTGp5xDWknaXN-k3pXwm/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/12KM2vdj1Gac5DK9YLjXNtMNp7qacHNu6/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-8010",
+  "employeeName": "Afrazier Nassal",
+  "designation": "Engineer",
+  "employeeId": "68168",
+  "nationality": "Filipino",
+  "iqamaNumber": "2483842916",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1gn5rQN0v_B4uuXVQ04Ei-OreunD40ZeL/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1gn5rQN0v_B4uuXVQ04Ei-OreunD40ZeL/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1HIMrMRT2LZ7lX3rezkH-y3c1bgL5y0IP/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/1xn3RXo6QdbCHA1irUcvPqtxH-wqNvTzf/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-1799",
+  "employeeName": "Alex Garcia Garcia",
+  "designation": "Engineer",
+  "employeeId": "67620",
+  "nationality": "Filipino",
+  "iqamaNumber": "2489688859",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1Pm-pZtoT6C19yztv3TTnPGZpggeId7Cq/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1Pm-pZtoT6C19yztv3TTnPGZpggeId7Cq/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1vpiCk3y2_hytf0wRw0cFyVPYU4rvUpMv/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/1-Gby9DR4aN07LeHamQMykYWDuei8Gsjr/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-1798",
+  "employeeName": "Mohna alkhaldi",
+  "designation": "Administrator",
+  "employeeId": "67524",
+  "nationality": "Saudi",
+  "iqamaNumber": "1092119575",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/1MeZ6lZhu1vGMQYtiep8r7_CJHUqLGTmw/view?usp=sharing"
+   },
+   "Cv": {
+    "docName": "CV",
+    "downloadUrl": "https://drive.google.com/file/d/1FlleXlu6GBzKg9VPiVZL6KBTiXVDUvGE/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-4179",
+  "employeeName": "Sher Shah",
+  "designation": "Administrator",
+  "employeeId": "65947",
+  "nationality": "Pakistani",
+  "iqamaNumber": "2443400342",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://www.dropbox.com/scl/fi/69shj9bcr2qvevd8477yx/401785_passprot.pdf?rlkey=qdyi9qkrx5n4pxk9v1m29r7qo&dl=0"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "Cv": {
+    "docName": "CV",
+    "downloadUrl": "https://drive.google.com/file/d/1m71acNx6uL6aMWQ22Cx6GRo21-Sq6z4E/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-1355",
+  "employeeName": "Eman AlNasser",
+  "designation": "Administrator",
+  "employeeId": "67712",
+  "nationality": "Saudi",
+  "iqamaNumber": "1063800229",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "Cv": {
+    "docName": "CV",
+    "downloadUrl": "https://drive.google.com/file/d/1-dcLxESUM5h-EsFwec-Dpy2ZS5y9ZcBC/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-0266",
+  "employeeName": "Mahabub Alam",
+  "designation": "Administrator",
+  "employeeId": "67592",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2515496525",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1gwqWGrAHIWnHgXgi53kO5AC-VSO13WIW/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1gwqWGrAHIWnHgXgi53kO5AC-VSO13WIW/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1JBXBSNvJ9I5N7Co3ny8_NiuQrB6aBorh/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1JBXBSNvJ9I5N7Co3ny8_NiuQrB6aBorh/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1_XW3ZC-252Zs5e2hDQTp5vGYQ5iBFRrF/view?usp=sharing"
+   },
+   "Cv": {
+    "docName": "CV",
+    "downloadUrl": "https://drive.google.com/file/d/1-dcLxESUM5h-EsFwec-Dpy2ZS5y9ZcBC/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "https://drive.google.com/file/d/1tCzCikb8ic5AhNAyx_fBrV4ZLnUM8X_P/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1tCzCikb8ic5AhNAyx_fBrV4ZLnUM8X_P/view?usp=sharing"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-1360",
+  "employeeName": "Moneer Abdulhadi M Al Nasser",
+  "designation": "Safety Supervisor",
+  "employeeId": "67941",
+  "nationality": "Saudi",
+  "iqamaNumber": "1010625711",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Administrative / Management",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "Cv": {
+    "docName": "CV",
+    "downloadUrl": "https://drive.google.com/file/d/1f6XwKGB9WWQzZTGQ_rNp-ZBK3gW6Zzq9/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-010-9406",
+  "employeeName": "Assauduzamman",
+  "designation": "Supervisor",
+  "employeeId": "65959",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2237075912",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1L9u_INTiVAKTuE3aeYS9cSVWjwG2ag9K/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1L9u_INTiVAKTuE3aeYS9cSVWjwG2ag9K/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1yIKcEkpVzHNZuGkRFEmVTNMFbHlMbJLO/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1yIKcEkpVzHNZuGkRFEmVTNMFbHlMbJLO/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1ufiqOOw2ie-gnfyutPocow0kZx2seHo-/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/1ufiqOOw2ie-gnfyutPocow0kZx2seHo-/view?usp=sharing"
+   },
+   "Cv": {
+    "docName": "CV",
+    "downloadUrl": "https://drive.google.com/file/d/1ufiqOOw2ie-gnfyutPocow0kZx2seHo-/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "https://drive.google.com/file/d/1O5zQQN5_Y8inY1jnsrMzyMbgWnwYHTnU/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1O5zQQN5_Y8inY1jnsrMzyMbgWnwYHTnU/view?usp=sharing"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-6938",
+  "employeeName": "Muhammad Wasid Sayed",
+  "designation": "Technician",
+  "employeeId": "68569",
+  "nationality": "Indian",
+  "iqamaNumber": "2383739907",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1I_UPPRLhlBAuByfkDNZmpQWb1cW0URjL/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1I_UPPRLhlBAuByfkDNZmpQWb1cW0URjL/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1e-vYzDcFgGVQ-WyXSZHNqFN9TpmvQvIV/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1e-vYzDcFgGVQ-WyXSZHNqFN9TpmvQvIV/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1e-vYzDcFgGVQ-WyXSZHNqFN9TpmvQvIV/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/1ujwMv40yFhIMAq2CN7Jz9552fiVq73Tg/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "0",
+  "employeeName": "MD Sohag",
+  "designation": "labor",
+  "employeeId": "67490",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2523266126",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1zVK_wefUwsQgdFCUjHQr9B8C-j1AUgP_/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1zVK_wefUwsQgdFCUjHQr9B8C-j1AUgP_/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "https://drive.google.com/file/d/1P0tT_o5zEy1O4MZPl1eWU2YiQtxaPMFI/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1P0tT_o5zEy1O4MZPl1eWU2YiQtxaPMFI/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": ""
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "",
+    "imgUrl": ""
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "https://drive.google.com/file/d/1zVK_wefUwsQgdFCUjHQr9B8C-j1AUgP_/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1zVK_wefUwsQgdFCUjHQr9B8C-j1AUgP_/view?usp=sharing"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-7040",
+  "employeeName": "MOHAMMED MUSLIM",
+  "designation": "labor",
+  "employeeId": "68576",
+  "nationality": "Indian",
+  "iqamaNumber": "2255145613",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1ZngDzQ9X53xidX2ynJQQickNZqQLmW26/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1ZngDzQ9X53xidX2ynJQQickNZqQLmW26/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1tyfQubM3a_plXYUsx3f2lebVVOpDJnid/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Shahbaz Khan Banaras Khan",
+  "designation": "labor",
+  "employeeId": "68543",
+  "nationality": "Pakistani",
+  "iqamaNumber": "2345076778",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1PEsfRpUZLkY-QgcSjDaYu5C1o7AQJnRQ/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1PEsfRpUZLkY-QgcSjDaYu5C1o7AQJnRQ/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1S4__a_ccCWfoHOUD0XusgMxZboChMU5i/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1S4__a_ccCWfoHOUD0XusgMxZboChMU5i/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1qiml6I4CmbN7eXJHKbqrLC8RFOf9tTeN/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1qiml6I4CmbN7eXJHKbqrLC8RFOf9tTeN/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Coyle Kay",
+  "designation": "labor",
+  "employeeId": "68544",
+  "nationality": "Nepali",
+  "iqamaNumber": "2396566198",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1OzKfhRD668iCfygBTomFpVDkFOWFhFX5/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1OzKfhRD668iCfygBTomFpVDkFOWFhFX5/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1OzKfhRD668iCfygBTomFpVDkFOWFhFX5/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MAZIBUR RAHMAN",
+  "designation": "labor",
+  "employeeId": "68560",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2495728608",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "https://drive.google.com/file/d/18rO90j2fgk5pi7iAv9XqfM9Dob1EeQ_9/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1CbwRfy1jYCjJ2ByhGGUH2Kp4EgQwQy00/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "ASHARFUL ISLAM",
+  "designation": "labor",
+  "employeeId": "68570",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2547721387",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://www.dropbox.com/scl/fi/a8ho4uex26e6x3mjyofzi/412432_Passprot.pdf?rlkey=tai1jx1phzn5or7fa3ew988wj&dl=0"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Rafiq Robiul",
+  "designation": "labor",
+  "employeeId": "68555",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2556727580",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1E7fTw1X3F3U-Xo-LFBYrzKEDPAfqjsOQ/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-0283",
+  "employeeName": "Mahadi Hassan",
+  "designation": "Technician",
+  "employeeId": "68103",
+  "nationality": "Saudi",
+  "iqamaNumber": "1114777830",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/11a4hbFbqt5RdeF9aFKHYXOwJhOo0xsOX/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "https://drive.google.com/file/d/11a4hbFbqt5RdeF9aFKHYXOwJhOo0xsOX/view?usp=sharing"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-0522",
+  "employeeName": "ZAKEER HUSSAIN",
+  "designation": "Technician",
+  "employeeId": "65960",
+  "nationality": "Indian",
+  "iqamaNumber": "2397587276",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1GoVJZ0Vb-7LX4ZSqFPwL4KUCZgu8CUZ4/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1GoVJZ0Vb-7LX4ZSqFPwL4KUCZgu8CUZ4/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/182xsBzQfAxSPsFTjeUUJqZGGdevKy0NS/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/182xsBzQfAxSPsFTjeUUJqZGGdevKy0NS/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1TzNEj1uYJTthHJvP8lt0DYAYLLTmatq3/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-0510",
+  "employeeName": "Mohammad Aslam Mohammad Juhar",
+  "designation": "Technician",
+  "employeeId": "67728",
+  "nationality": "Indian",
+  "iqamaNumber": "2338250380",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1yBEMyntbe7lsGLwH7Vufn_xW_Ej58o2Q/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1yBEMyntbe7lsGLwH7Vufn_xW_Ej58o2Q/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "https://drive.google.com/file/d/13W05QiyggSyIlmAC6ZsbiupcVoss7gLg/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/13W05QiyggSyIlmAC6ZsbiupcVoss7gLg/view?usp=sharing"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Julio Jr Corpuz Doria",
+  "designation": "Technician",
+  "employeeId": "67723",
+  "nationality": "Filipino",
+  "iqamaNumber": "2272779600",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1hxSAx7i51GsDiRakWUzSe_CyWosJjiWc/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1hxSAx7i51GsDiRakWUzSe_CyWosJjiWc/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://www.dropbox.com/scl/fi/q1t1vrs403ieyz32nj794/401787_Passprot.pdf?rlkey=ddvnaecv2zxx39u2vq9v6juud&dl=0",
+    "imgUrl": "https://www.dropbox.com/scl/fi/q1t1vrs403ieyz32nj794/401787_Passprot.pdf?rlkey=ddvnaecv2zxx39u2vq9v6juud&dl=0"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "https://drive.google.com/file/d/19Lc4wtc_uG5AoyuBbI57JtfUTW1DzTer/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/19Lc4wtc_uG5AoyuBbI57JtfUTW1DzTer/view?usp=sharing"
+   }
+  }
+ },
+ {
+  "docId": "DMM-010-9675",
+  "employeeName": "MOHAMMAD LUQMAN",
+  "designation": "Technician",
+  "employeeId": "65651",
+  "nationality": "Indian",
+  "iqamaNumber": "2268099096",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/15YrOAcf8y-44CsFTLNuDzCtRJ-LuKw-b/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/15YrOAcf8y-44CsFTLNuDzCtRJ-LuKw-b/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/116WU2janfj2I110ynN4TuRh6pKiLs9wD/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/116WU2janfj2I110ynN4TuRh6pKiLs9wD/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/116WU2janfj2I110ynN4TuRh6pKiLs9wD/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/1sju9EHrJv9_Z4y6P83RCPwfk2hc6nybt/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "https://drive.google.com/file/d/1Xy2LCDGX4ayC7frLpW--Fa4AmHlg9ECt/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1Xy2LCDGX4ayC7frLpW--Fa4AmHlg9ECt/view?usp=sharing"
+   }
+  }
+ },
+ {
+  "docId": "DMM-011-0517",
+  "employeeName": "MOHAMMAD ALAMIN MIAH",
+  "designation": "labor",
+  "employeeId": "65559",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2484839572",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1W9-uaFf9DHsBkzPV_uXi8mULJYzPSaTt/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1W9-uaFf9DHsBkzPV_uXi8mULJYzPSaTt/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1igcJjY4jkl-vX3JIi58QmAmP0j36pk33/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1igcJjY4jkl-vX3JIi58QmAmP0j36pk33/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1igcJjY4jkl-vX3JIi58QmAmP0j36pk33/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "https://drive.google.com/file/d/1igcJjY4jkl-vX3JIi58QmAmP0j36pk33/view?usp=sharing"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-010-9420",
+  "employeeName": "MANNAN PRODHAN",
+  "designation": "labor",
+  "employeeId": "65558",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2495724227",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-012-3208",
+  "employeeName": "Kazi Menhaj Ahmed",
+  "designation": "Supervisor",
+  "employeeId": "29643",
+  "nationality": "Indian",
+  "iqamaNumber": "2150142210",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-010-8410",
+  "employeeName": "Ghulam Qaiser",
+  "designation": "labor",
+  "employeeId": "68503",
+  "nationality": "Pakistani",
+  "iqamaNumber": "2636519080",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD Jahidur Rahman",
+  "designation": "labor",
+  "employeeId": "68766",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2576353243",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1ftBNUedeQfuHgniCNFnzNb8jJaTJsERM/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1ftBNUedeQfuHgniCNFnzNb8jJaTJsERM/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1ftBNUedeQfuHgniCNFnzNb8jJaTJsERM/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD Iqbalal Hasan",
+  "designation": "labor",
+  "employeeId": "68763",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2627978048",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1jIS__JZGqiwdPC40dQsFKw5Lh2DyOAfg/view?usp=sharing"
+   }
+  }
+ },
+ {
+  "docId": "DMM-012-1766",
+  "employeeName": "Zeeshan Hussain Shah",
+  "designation": "labor",
+  "employeeId": "68753",
+  "nationality": "Pakistani",
+  "iqamaNumber": "2636518140",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1iMUdgc-iXzMJmuJhdaqGT41NGadEYzDe/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1iMUdgc-iXzMJmuJhdaqGT41NGadEYzDe/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1pRak_YHXtdfv7_rFiuqWDMk31W3ELlTk/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "DMM-010-9478",
+  "employeeName": "Saefarz Ahemd",
+  "designation": "labor",
+  "employeeId": "68758",
+  "nationality": "Pakistani",
+  "iqamaNumber": "2637188778",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Ismail Uddin",
+  "designation": "labor",
+  "employeeId": "68785",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2626890988",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "https://drive.google.com/file/d/1umEIupzYDn9QX4ylDUsKiyFpoFu_2gUO/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1umEIupzYDn9QX4ylDUsKiyFpoFu_2gUO/view?usp=sharing"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A",
+    "imgUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1xQhgiSDBeqw5C92_Z8jSPeCozXKtwTuI/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1xQhgiSDBeqw5C92_Z8jSPeCozXKtwTuI/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1xQhgiSDBeqw5C92_Z8jSPeCozXKtwTuI/view?usp=sharing",
+    "imgUrl": "https://drive.google.com/file/d/1xQhgiSDBeqw5C92_Z8jSPeCozXKtwTuI/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD Suman",
+  "designation": "labor",
+  "employeeId": "68768",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2622835896",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Irrigation",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "ALI ALMAHASNAH",
+  "designation": "Supervisor",
+  "employeeId": "67706",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "1103136923",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-0196",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Nawaf Saeed Alghamgi",
+  "designation": "Safety Supervisor",
+  "employeeId": "67940",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "1098719253",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-010-8678",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "YAZAN ABU OBAYD",
+  "designation": "Supervisor",
+  "employeeId": "70782",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2117833687",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-7726",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Hussain Saleh Alyosef",
+  "designation": "Technician",
+  "employeeId": "67415",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "1028504395",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-1205",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Mohhamad Hasan ali Abarar",
+  "designation": "Supervisor",
+  "employeeId": "68568",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "AB045647",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "0",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "BILLAL",
+  "designation": "Technician",
+  "employeeId": "68565",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2182500070",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "https://drive.google.com/file/d/1r3_5Rk3JBa5zoZhY9fAZxCuh2aQFyWEU/view?usp=sharing"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "https://drive.google.com/file/d/1r3_5Rk3JBa5zoZhY9fAZxCuh2aQFyWEU/view?usp=sharing"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-012-1999",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MONAYEM HOSSAN",
+  "designation": "Technician",
+  "employeeId": "68566",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2493550483",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-012-2131",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Almubarak Anwar",
+  "designation": "Technician",
+  "employeeId": "68580",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "1059685774",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-8164",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Mohammad Safi Idris",
+  "designation": "Technician",
+  "employeeId": "68573",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2510919497",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-6382",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Harun Mohammad",
+  "designation": "labor",
+  "employeeId": "68542",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2516224769",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-7725",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Azizul Haque",
+  "designation": "labor",
+  "employeeId": "68550",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2508426216",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-9301",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Khalilur Rahman",
+  "designation": "labor",
+  "employeeId": "68551",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2509443277",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-9604",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD MOSTAFA KAMAL",
+  "designation": "labor",
+  "employeeId": "68552",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2515581342",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-9603",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MOHAMMAD FARUQ AHMED",
+  "designation": "labor",
+  "employeeId": "68553",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2515192462",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-012-5663",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Abdul Jabbar Mohammad",
+  "designation": "Technician",
+  "employeeId": "68509",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2381603584",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-0290",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Moustafa Kamel",
+  "designation": "Technician",
+  "employeeId": "68820",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2470358843",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MUSTAFA AL MUBARAK",
+  "designation": "Technician",
+  "employeeId": "65986",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "1045951728",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-6556",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Ali Hussain Al Hamqan",
+  "designation": "Administrator",
+  "employeeId": "67715",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "1007068537",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-0779",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Ahsan Bundu",
+  "designation": "labor",
+  "employeeId": "67365",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2545542009",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-0285",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "IRSHAD AHMAD",
+  "designation": "labor",
+  "employeeId": "67462",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2547944518",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-6378",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Shankar Krishnappa",
+  "designation": "labor",
+  "employeeId": "67931",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2636522639",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-3964",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Mohammed mosim",
+  "designation": "labor",
+  "employeeId": "67855",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2636524395",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-012-4188",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Bijoy Roy",
+  "designation": "labor",
+  "employeeId": "68758",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2630495691",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Sanjoy Roy",
+  "designation": "labor",
+  "employeeId": "68760",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2630495659",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-8486",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Sabuj",
+  "designation": "labor",
+  "employeeId": "68733",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2631190523",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD yashin",
+  "designation": "labor",
+  "employeeId": "68731",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2631190739",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD salim",
+  "designation": "labor",
+  "employeeId": "68730",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2596870424",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-6379",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Waskoroni",
+  "designation": "labor",
+  "employeeId": "68740",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2627145473",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD Sumon",
+  "designation": "labor",
+  "employeeId": "68742",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2630239016",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD Saiful Islam",
+  "designation": "labor",
+  "employeeId": "68729",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2629534708",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-6737",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Asa Pramanik",
+  "designation": "labor",
+  "employeeId": "68745",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2631316235",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-012-5175",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD Anowar Shek",
+  "designation": "labor",
+  "employeeId": "68738",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2630239180",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD Alam Miha",
+  "designation": "labor",
+  "employeeId": "68739",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2630239149",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-012-3711",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD Hassan",
+  "designation": "labor",
+  "employeeId": "68750",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2626474189",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-6736",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "MD Forid Ali",
+  "designation": "labor",
+  "employeeId": "68732",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2631189491",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Muhammad Shabir Hassan",
+  "designation": "labor",
+  "employeeId": "70770",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2640422792",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Umar Daraz Khan",
+  "designation": "labor",
+  "employeeId": "69200",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2589367313",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-012-5674",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Sojib haque miah",
+  "designation": "labor",
+  "employeeId": "67742",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2615719156",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Mojibor Rahaman",
+  "designation": "labor",
+  "employeeId": "68735",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2631190846",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Imran miah",
+  "designation": "labor",
+  "employeeId": "67743",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2608329096",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Mohammad Namdim",
+  "designation": "labor",
+  "employeeId": "69257",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2637191046",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-6381",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Mohd Sakib",
+  "designation": "labor",
+  "employeeId": "70773",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2640701864",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "Ali Aimuzayan",
+  "designation": "labor",
+  "employeeId": "68151",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "1052320213",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "DMM-011-1915",
+    "imgUrl": "NA"
+   }
+  }
+ },
+ {
+  "docId": "N/A",
+  "employeeName": "SUMON MIA",
+  "designation": "labor",
+  "employeeId": "68772",
+  "nationality": "Bangladeshi",
+  "iqamaNumber": "2631939903",
+  "refCode": "0",
+  "email": "",
+  "mobile": "",
+  "photoUrl": "",
+  "group": "Roads and Grounds",
+  "docs": {
+   "jobOffer": {
+    "docName": "Job Offer",
+    "downloadUrl": "N/A"
+   },
+   "gacaCertificate": {
+    "docName": "GACA Certificate",
+    "downloadUrl": "N/A"
+   },
+   "joining": {
+    "docName": "Joining Document",
+    "downloadUrl": "N/A"
+   },
+   "iqama": {
+    "docName": "Iqama",
+    "downloadUrl": "N/A"
+   },
+   "passport": {
+    "docName": "Passport",
+    "downloadUrl": "N/A"
+   },
+   "others": {
+    "docName": "Other Document",
+    "downloadUrl": "NA"
+   },
+   "aid": {
+    "docName": "A/ID",
+    "downloadUrl": "NA",
+    "imgUrl": "NA"
+   },
+   "dacoId": {
+    "docName": "DACO ID",
+    "downloadUrl": "N/A",
+    "imgUrl": "NA"
+   }
+  }
+ }
 ]
