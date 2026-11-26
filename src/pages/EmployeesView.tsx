@@ -114,6 +114,167 @@ function keyPoints(P: Employee[], removed: number): { t: React.ReactNode; tone: 
 }
 
 /* ================================================================== */
+
+/* ================================================================== *
+ *  Excel (.xlsx) -> Employee[]   (runs in the browser, no packages)
+ *  Same reader idea as the Fleet Dashboard "Update from Excel".
+ * ================================================================== */
+async function unzip(buf: ArrayBuffer) {
+  const u8 = new Uint8Array(buf), dv = new DataView(buf), td = new TextDecoder();
+  let e = -1;
+  for (let i = u8.length - 22; i >= Math.max(0, u8.length - 65557); i--)
+    if (dv.getUint32(i, true) === 0x06054b50) { e = i; break; }
+  if (e < 0) throw new Error("This is not an .xlsx Excel file.");
+  const n = dv.getUint16(e + 10, true);
+  const F: Record<string, { m: number; c: number; o: number }> = {};
+  let p = dv.getUint32(e + 16, true);
+  for (let k = 0; k < n && dv.getUint32(p, true) === 0x02014b50; k++) {
+    const nl = dv.getUint16(p + 28, true);
+    F[td.decode(u8.subarray(p + 46, p + 46 + nl))] = { m: dv.getUint16(p + 10, true), c: dv.getUint32(p + 20, true), o: dv.getUint32(p + 42, true) };
+    p += 46 + nl + dv.getUint16(p + 30, true) + dv.getUint16(p + 32, true);
+  }
+  return async (name: string): Promise<string | null> => {
+    const z = F[name]; if (!z) return null;
+    const st = z.o + 30 + dv.getUint16(z.o + 26, true) + dv.getUint16(z.o + 28, true);
+    const data = u8.subarray(st, st + z.c);
+    if (z.m === 0) return td.decode(data);
+    if (typeof DecompressionStream === "undefined") throw new Error("This browser cannot read Excel files – use a current Chrome, Edge, Safari or Firefox.");
+    const stream = new Blob([data as BlobPart]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+    return td.decode(await new Response(stream).arrayBuffer());
+  };
+}
+
+type Cell = string | number | boolean | null;
+async function readXlsx(buf: ArrayBuffer): Promise<Record<string, Cell[][]>> {
+  const get = await unzip(buf);
+  const X = (t: string) => new DOMParser().parseFromString(t, "application/xml");
+  const A = (el: Document | Element, n: string) => Array.from(el.getElementsByTagName(n));
+  const wbx = await get("xl/workbook.xml"); if (!wbx) throw new Error("Workbook not found in this file.");
+  const wb = X(wbx), rl = X((await get("xl/_rels/workbook.xml.rels")) || "<r/>"), rm: Record<string, string> = {};
+  A(rl, "Relationship").forEach((r) => (rm[r.getAttribute("Id") || ""] = r.getAttribute("Target") || ""));
+  const ssx = await get("xl/sharedStrings.xml");
+  const SS = ssx ? A(X(ssx), "si").map((si) => A(si, "t").map((t) => t.textContent).join("")) : [];
+  const col = (r: string) => { let c = 0; for (const ch of r.replace(/\d+/g, "")) c = c * 26 + ch.charCodeAt(0) - 64; return c - 1; };
+  const out: Record<string, Cell[][]> = {};
+  for (const sh of A(wb, "sheet")) {
+    let t = rm[sh.getAttribute("r:id") || ""]; if (!t) continue;
+    t = t.startsWith("/") ? t.slice(1) : "xl/" + t.replace(/^\.\//, "");
+    const x = await get(t); if (!x) continue;
+    const rows: Cell[][] = [];
+    A(X(x), "row").forEach((r) => {
+      const a: Cell[] = [];
+      A(r, "c").forEach((c) => {
+        const ty = c.getAttribute("t"), v = c.getElementsByTagName("v")[0];
+        let val: Cell = null;
+        if (ty === "s") val = v ? SS[+(v.textContent || 0)] : null;
+        else if (ty === "inlineStr") val = A(c, "t").map((t2) => t2.textContent).join("");
+        else if (ty === "str") val = v ? v.textContent : null;
+        else if (ty === "b") val = v ? v.textContent === "1" : null;
+        else if (ty !== "e" && v) val = +(v.textContent || 0);
+        a[col(c.getAttribute("r") || "A1")] = val;
+      });
+      rows[+(r.getAttribute("r") || 1) - 1] = a;
+    });
+    out[(sh.getAttribute("name") || "Sheet").trim()] = rows;
+  }
+  return out;
+}
+
+/** Excel column names we accept (any capital letters / spaces / symbols) */
+const ALIAS: Record<string, string[]> = {
+  name: ["name", "employeename", "fullname", "employee", "staffname"],
+  email: ["email", "emailaddress", "mail"],
+  phoneNumber: ["phonenumber", "phone", "mobile", "mobilenumber", "contactnumber", "contact", "phoneno"],
+  jobTitle: ["jobtitle", "title", "position", "designation", "job"],
+  idNumber: ["idnumber", "idiqamanumber", "iqama", "iqamanumber", "iqamano", "iqamaid", "nationalid", "idno"],
+  employeeId: ["employeeid", "emplyeeid", "empid", "employeeno", "employeenumber", "emplyeeno", "empno", "staffid", "employeecode", "empcode"],
+  dacoId: ["dacoid", "daco", "dacono", "dacopass", "dacoidnumber"],
+  group: ["group", "department", "section", "team", "subsection", "unit"],
+  joiningDate: ["joiningdate", "joindate", "dateofjoining", "doj", "joined", "startdate"],
+  nationality: ["nationality", "country"],
+  companyName: ["companyname", "company", "contractor", "contractorname", "employer"],
+  status: ["status", "employeestatus"],
+  remark: ["remark", "remarks", "comment", "comments", "note", "notes"],
+};
+const norm = (v: unknown) => String(v ?? "").toLowerCase().replace(/[^a-z0-9]/g, "");
+const LABEL: Record<string, string> = { name: "Name", email: "Email", phoneNumber: "Phone Number", jobTitle: "Job Title", idNumber: "ID / Iqama Number", employeeId: "Employee ID", dacoId: "DACO ID", group: "Group", joiningDate: "Joining Date", nationality: "Nationality", companyName: "Company Name", status: "Status", remark: "Remark" };
+/** exact name first; otherwise the longest known word found inside the header, e.g. "Job Title (Designation)" -> jobTitle */
+function matchKey(h: unknown): string {
+  const n = norm(h); if (!n) return "";
+  let best = "", len = 0;
+  for (const [k, list] of Object.entries(ALIAS))
+    for (const a of list) {
+      if (n === a) return k;
+      if (a.length >= 4 && n.includes(a) && a.length > len) { best = k; len = a.length; }
+    }
+  return best;
+}
+
+const toText = (v: Cell) => (v == null ? "" : typeof v === "number" ? String(v) : String(v).trim().replace(/\s+/g, " "));
+const toIsoDate = (v: Cell): string => {
+  if (v == null || v === "") return "";
+  if (typeof v === "number") return v > 20000 && v < 80000 ? new Date(Math.round((v - 25569) * 864e5)).toISOString() : "";
+  const s = String(v).trim();
+  let m = s.match(/^(\d{4})-(\d{2})-(\d{2})/); if (m) return `${m[1]}-${m[2]}-${m[3]}T00:00:00.000Z`;
+  m = s.match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})/); // day / month / year (Saudi & UK style)
+  if (m) return `${m[3]}-${m[2].padStart(2, "0")}-${m[1].padStart(2, "0")}T00:00:00.000Z`;
+  const d = new Date(s + " UTC"); return isNaN(+d) ? "" : d.toISOString();
+};
+const toStatus = (v: Cell) => {
+  const s = norm(v);
+  return !s ? "ACTIVE" : s.startsWith("act") ? "ACTIVE" : s.startsWith("inact") || s.startsWith("left") || s.startsWith("term") ? "INACTIVE" : s.includes("leave") ? "ON_LEAVE" : String(v).toUpperCase().replace(/[\s-]+/g, "_");
+};
+
+type Converted = { list: Employee[]; sheet: string; rows: number; skipped: number; unknownCols: string[]; missing: string[] };
+/** Find the sheet + header row that has a Name column and convert every row to the Employee JSON shape */
+async function excelToEmployees(buf: ArrayBuffer): Promise<Converted> {
+  const sheets = await readXlsx(buf);
+  for (const [sheet, all] of Object.entries(sheets)) {
+    const rows = all.filter(Boolean);
+    const hi = rows.slice(0, 10).findIndex((r) => r.some((c) => ALIAS.name.includes(norm(c))));
+    if (hi < 0) continue;
+    const head = rows[hi], idx: Record<string, number> = {}, unknownCols: string[] = [];
+    head.forEach((h, i) => {
+      const k = matchKey(h);
+      if (k && !(k in idx)) idx[k] = i; else if (h != null && String(h).trim()) unknownCols.push(String(h).trim());
+    });
+    const missing = Object.keys(ALIAS).filter((k) => !(k in idx)).map((k) => LABEL[k]);
+    let skipped = 0;
+    const list: Employee[] = [];
+    rows.slice(hi + 1).forEach((r, n) => {
+      if (!r.some((c) => c != null && c !== "")) return;           // empty row
+      const g = (k: string) => (k in idx ? r[idx[k]] : null);
+      const name = toText(g("name"));
+      if (!name) { skipped++; return; }
+      let phone = toText(g("phoneNumber")); if (/^5\d{8}$/.test(phone)) phone = "0" + phone; // Excel drops the leading 0
+      const emp = toText(g("employeeId"));
+      list.push({
+        _id: `x${n}-${emp || name}`,
+        name, email: toText(g("email")), phoneNumber: phone, jobTitle: toText(g("jobTitle")),
+        idNumber: toText(g("idNumber")), employeeId: emp, dacoId: toText(g("dacoId")),
+        group: toText(g("group")), joiningDate: toIsoDate(g("joiningDate")), nationality: toText(g("nationality")),
+        companyName: toText(g("companyName")), status: toStatus(g("status")), remark: toText(g("remark")),
+      });
+    });
+    if (!list.length) throw new Error(`Sheet “${sheet}” has the columns but no employee rows.`);
+    return { list, sheet, rows: rows.length - hi - 1, skipped, unknownCols, missing };
+  }
+  throw new Error("No sheet with a “Name” column was found. Expected columns: Name, Job Title, Group, Company Name, Status, Employee ID, DACO ID, ID Number, Nationality, Joining Date, Phone Number, Email, Remark.");
+}
+
+const LSK = "employees-upload-v1";
+const DEFAULT_DATA_URL = "/data/employees.json"; // where the saved JSON is read from (public/data/employees.json)
+const ROW_CHOICES = [10, 25, 50, 100, 0];         // 0 = all rows
+
+/** 1 2 3 4 5 … 25  |  1 … 11 [12] 13 … 25  |  1 … 21 22 23 24 25 */
+function pageNums(cur: number, pages: number): (number | "…")[] {
+  const range = (a: number, b: number) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
+  if (pages <= 7) return range(1, pages);
+  if (cur <= 4) return [...range(1, 5), "…", pages];
+  if (cur >= pages - 3) return [1, "…", ...range(pages - 4, pages)];
+  return [1, "…", cur - 1, cur, cur + 1, "…", pages];
+}
+
 /** accept a plain list, or a wrapper like { data: [...] } / { employees: [...] } */
 const toList = (x: unknown): Employee[] =>
   Array.isArray(x) ? x
@@ -122,27 +283,38 @@ const toList = (x: unknown): Employee[] =>
     : [];
 
 /**
- *  <EmployeesView employees={list} />      – pass the list yourself
- *  <EmployeesView url="/api/employees" />  – or let the page load it (JSON)
- *  With no props it shows an empty page (no crash).
+ *  <EmployeesView />                         – loads /data/employees.json, saves Excel uploads there
+ *  <EmployeesView employees={list} />        – or pass the list yourself
+ *  <EmployeesView url="/api/employees" />    – or load it from another URL
+ *  saveUrl: where a converted Excel file is POSTed (default /api/employees, see vite-plugin-save-json.ts)
  */
-export default function EmployeesView({ employees, url }: { employees?: Employee[]; url?: string }) {
+export default function EmployeesView({ employees, url, saveUrl = "/api/employees" }: { employees?: Employee[]; url?: string; saveUrl?: string }) {
+  type Up = { file: string; at: string; list: Employee[] };
+  const [up, setUp] = useState<Up | null>(() => {
+    try { return JSON.parse(localStorage.getItem(LSK) || "null"); } catch { return null; }
+  });
+  const [busy, setBusy] = useState(false);
+  const [note, setNote] = useState<{ t: string; bad?: boolean } | null>(null);
+  const [drag, setDrag] = useState(false);
   const [fetched, setFetched] = useState<Employee[]>([]);
   const [err, setErr] = useState("");
   useEffect(() => {
-    if (!url) return;
+    if (employees) return;                     // list passed in – nothing to load
+    const src = url ?? DEFAULT_DATA_URL;
     let off = false;
-    fetch(url)
+    fetch(src, { cache: "no-store" })
       .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
       .then((j) => !off && setFetched(toList(j)))
-      .catch((e) => !off && setErr(`Could not load ${url}: ${e.message}`));
+      .catch((e) => { if (!off && url) setErr(`Could not load ${url}: ${e.message}`); }); // default file may not exist yet – stay quiet
     return () => { off = true; };
-  }, [url]);
+  }, [url, employees]);
 
-  const all = useMemo(() => (employees ? toList(employees) : fetched), [employees, fetched]);
+  const all = useMemo(() => (up ? up.list : employees ? toList(employees) : fetched), [up, employees, fetched]);
   const P = useMemo(() => dedupe(all), [all]);
   const removed = all.length - P.length;
 
+  const [size, setSize] = useState(10);   // rows per page, 0 = all
+  const [page, setPage] = useState(1);
   const [q, setQ] = useState("");
   const [group, setGroup] = useState("");
   const [company, setCompany] = useState("");
@@ -160,11 +332,17 @@ export default function EmployeesView({ employees, url }: { employees?: Employee
       (!group || (clean(e.group) || "Unknown") === group) &&
       (!company || (clean(e.companyName) || "Unknown") === company) &&
       (!status || e.status === status) &&
-      (!t || [e.name, e.jobTitle, e.employeeId, e.dacoId, e.nationality, e.remark].some((x) => clean(x).toLowerCase().includes(t)))
+      (!t || [e.name, e.jobTitle, e.employeeId, e.dacoId, e.nationality, e.remark, e.group, e.companyName, e.phoneNumber, e.email].some((x) => clean(x).toLowerCase().includes(t)))
     ).sort((a, b) => clean(a.name).localeCompare(clean(b.name)));
   }, [P, q, group, company, status]);
 
   const kp = useMemo(() => (P.length ? keyPoints(P, removed) : []), [P, removed]);
+  useEffect(() => setPage(1), [q, group, company, status, size, all]);   // back to page 1 when the list changes
+  const pages = size ? Math.max(1, Math.ceil(list.length / size)) : 1;
+  const cur = Math.min(page, pages);
+  const rows = size ? list.slice((cur - 1) * size, cur * size) : list;
+  const from = list.length ? (size ? (cur - 1) * size + 1 : 1) : 0;
+  const to = size ? Math.min(cur * size, list.length) : list.length;
   const act = P.filter((e) => e.status === "ACTIVE").length;
   const tp = P.filter((e) => /transfer pending/i.test(clean(e.remark))).length;
   const canHover = typeof window !== "undefined" && window.matchMedia?.("(hover:hover)").matches;
@@ -176,13 +354,55 @@ export default function EmployeesView({ employees, url }: { employees?: Employee
     return () => window.removeEventListener("keydown", f);
   }, []);
 
+  /** Excel -> JSON -> table (automatic) */
+  async function loadFile(file?: File | null) {
+    if (!file) return;
+    if (!/\.xlsx$/i.test(file.name)) { setNote({ t: "Please choose an .xlsx Excel file.", bad: true }); return; }
+    setBusy(true); setNote(null);
+    try {
+      const r = await excelToEmployees(await file.arrayBuffer());
+      const next: Up = { file: file.name, at: new Date().toLocaleString("en-GB"), list: r.list };
+      setUp(next);
+
+      // save the JSON into the project data folder (needs the dev-server plugin) – otherwise download it
+      let saved = "";
+      try {
+        const res = await fetch(saveUrl, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(r.list, null, 2) });
+        const j = await res.json().catch(() => ({}));
+        if (!res.ok || !j.ok) throw new Error(j.error || `HTTP ${res.status}`);
+        saved = `JSON saved to ${j.path}`;
+        setFetched(r.list);                                    // the saved file is now the main data
+        try { localStorage.removeItem(LSK); } catch { /* ignore */ }
+      } catch {
+        try { localStorage.setItem(LSK, JSON.stringify(next)); } catch { /* storage full / blocked – still works */ }
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([JSON.stringify(r.list, null, 2)], { type: "application/json" }));
+        a.download = "employees.json"; a.click(); URL.revokeObjectURL(a.href);
+        saved = "could not save to the data folder (save plugin not running), so employees.json was downloaded – put it in public/data/";
+      }
+      setView("table"); setQ(""); setGroup(""); setCompany(""); setStatus("");
+      setNote({ t: `Updated from ${file.name}: ${r.list.length} employees read from sheet “${r.sheet}”` + (r.skipped ? ` · ${r.skipped} row(s) skipped (no name)` : "") + (r.unknownCols.length ? ` · ignored columns: ${r.unknownCols.join(", ")}` : "") + (r.missing.length ? ` · no column found for: ${r.missing.join(", ")}${r.missing.includes("Status") ? " (everyone is set to Active)" : ""}` : "") + ` · ${saved}.` });
+    } catch (e) {
+      setNote({ t: "Could not read this file: " + (e instanceof Error ? e.message : String(e)), bad: true });
+    } finally { setBusy(false); }
+  }
+  const useOriginal = () => { try { localStorage.removeItem(LSK); } catch { /* ignore */ } setUp(null); setNote({ t: "Back to the original data." }); };
+  const downloadJson = () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(P, null, 2)], { type: "application/json" }));
+    a.download = "employees.json"; a.click(); URL.revokeObjectURL(a.href);
+  };
+
   const onCard = (e: Employee) => {
     if (!canHover && flipped !== e._id) return setFlipped(e._id); // touch: 1st tap flips, 2nd opens
     setOpen(e);
   };
 
   return (
-    <div className="emp">
+    <div className={"emp" + (drag ? " drop" : "")}
+      onDragOver={(e) => { if (e.dataTransfer.types.includes("Files")) { e.preventDefault(); setDrag(true); } }}
+      onDragLeave={(e) => { if (!e.relatedTarget) setDrag(false); }}
+      onDrop={(e) => { e.preventDefault(); setDrag(false); loadFile(e.dataTransfer.files[0]); }}>
       <style>{CSS}</style>
 
       <header className="eh">
@@ -193,6 +413,13 @@ export default function EmployeesView({ employees, url }: { employees?: Employee
       </header>
 
       <main>
+        {note && <div className={"card note" + (note.bad ? " bad" : "")} role="status">{note.t}</div>}
+        {up && (
+          <div className="card note">
+            Showing uploaded file <b>{up.file}</b> · loaded {up.at} ·{" "}
+            <button className="lnk" onClick={useOriginal}>Use original data</button>
+          </div>
+        )}
         {err && <div className="card" style={{ color: "var(--r)" }}>{err}</div>}
         {!err && !P.length && <div className="card mut">No employee data yet. Pass <code>employees</code> or <code>url</code> to this component.</div>}
 
@@ -219,6 +446,12 @@ export default function EmployeesView({ employees, url }: { employees?: Employee
           <div className="hd">
             <h2>Employees<small> {list.length} shown{group ? ` · ${group}` : ""}</small></h2>
             <div className="ctl">
+              <input id="emp-xf" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden
+                onChange={(e) => { loadFile(e.target.files?.[0]); e.target.value = ""; }} />
+              <button className="xb" disabled={busy} onClick={() => document.getElementById("emp-xf")?.click()} title="Choose an .xlsx file, or drop it anywhere on this page">
+                {busy ? "Reading…" : "⬆ Update from Excel"}
+              </button>
+              <button className="xb alt" disabled={!P.length} onClick={downloadJson} title="Save the current list as employees.json">⬇ JSON</button>
               <div className="tg">
                 <button className={view === "cards" ? "on" : ""} onClick={() => setView("cards")}>Flip cards</button>
                 <button className={view === "table" ? "on" : ""} onClick={() => setView("table")}>Table</button>
@@ -233,7 +466,6 @@ export default function EmployeesView({ employees, url }: { employees?: Employee
                 <option value="INACTIVE">Inactive</option>
                 <option value="ON_LEAVE">On leave</option>
               </select>
-              <input className="f" type="search" placeholder="Search name, ID, title…" value={q} onChange={(e) => setQ(e.target.value)} />
             </div>
           </div>
 
@@ -242,6 +474,22 @@ export default function EmployeesView({ employees, url }: { employees?: Employee
             {groups.map(([g, n]) => (
               <button key={g} className={group === g ? "on" : ""} onClick={() => setGroup(group === g ? "" : g)}>{g} ({n})</button>
             ))}
+          </div>
+
+          <div className="bar">
+            <div className="sr">
+              <span aria-hidden="true">🔍</span>
+              <input type="search" placeholder="Search name, ID, job title, group, company…" value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search employees" />
+              {q && <button className="clr" onClick={() => setQ("")} aria-label="Clear search">✕</button>}
+            </div>
+            {view === "table" && (
+              <label className="rp">Show
+                <select className="f" value={size} onChange={(e) => setSize(+e.target.value)} aria-label="Rows per page">
+                  {ROW_CHOICES.map((n) => <option key={n} value={n}>{n ? `${n} rows` : "All rows"}</option>)}
+                </select>
+              </label>
+            )}
+            <span className="cnt">{view === "table" ? `Showing ${from}–${to} of ${list.length}` : `${list.length} shown`}</span>
           </div>
 
           {view === "cards" ? (
@@ -286,9 +534,9 @@ export default function EmployeesView({ employees, url }: { employees?: Employee
               <table>
                 <thead><tr><th>#</th><th className="l">Name</th><th className="l">Job title</th><th className="l">Group</th><th className="l">Company</th><th>Employee ID</th><th>DACO ID</th><th className="l">Nationality</th><th>Joined</th><th>Status</th><th className="l">Remark</th></tr></thead>
                 <tbody>
-                  {list.map((e, i) => (
+                  {rows.map((e, i) => (
                     <tr key={e._id}>
-                      <td>{i + 1}</td>
+                      <td>{(size ? (cur - 1) * size : 0) + i + 1}</td>
                       <td className="l"><button className="lnk" onClick={() => setOpen(e)}>{e.name}</button></td>
                       <td className="l">{title(clean(e.jobTitle))}</td>
                       <td className="l">{e.group}</td>
@@ -301,9 +549,19 @@ export default function EmployeesView({ employees, url }: { employees?: Employee
                       <td className="l">{e.remark}</td>
                     </tr>
                   ))}
+                  {!rows.length && <tr><td colSpan={11} className="mut" style={{ padding: 18 }}>No employees match.</td></tr>}
                 </tbody>
               </table>
             </div>
+          )}
+          {view === "table" && size > 0 && pages > 1 && (
+            <nav className="pg" aria-label="Pages">
+              <button disabled={cur === 1} onClick={() => setPage(cur - 1)}>‹ Prev</button>
+              {pageNums(cur, pages).map((n, i) => n === "…"
+                ? <span key={"e" + i} className="dots">…</span>
+                : <button key={n} className={n === cur ? "on" : ""} aria-current={n === cur ? "page" : undefined} onClick={() => setPage(n)}>{n}</button>)}
+              <button disabled={cur === pages} onClick={() => setPage(cur + 1)}>Next ›</button>
+            </nav>
           )}
         </div>
       </main>
@@ -404,6 +662,17 @@ const CSS = `
 .vph{display:flex;align-items:center;gap:10px;padding:14px 18px;background:linear-gradient(90deg,#2b2169,#4a3a94);color:#fff;position:sticky;top:0}
 .vph h3{margin:0;font-size:16px}.sp{flex:1}.x{background:rgba(255,255,255,.15);border:0;color:#fff;border-radius:6px;width:30px;height:30px;cursor:pointer}
 .dl{display:grid;grid-template-columns:130px 1fr;gap:0;margin:0;padding:6px 18px 16px}.dl dt{color:var(--mut);padding:8px 0;border-bottom:1px solid var(--line)}.dl dd{margin:0;padding:8px 0;border-bottom:1px solid var(--line);font-weight:600;word-break:break-word}
+.xb{border:0;background:var(--sel2);color:#fff;border-radius:6px;padding:7px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer}.xb.alt{background:#fff;color:var(--sel2);border:1px solid #cfc6e6}.xb:disabled{opacity:.6;cursor:default}
+.note{padding:10px 16px;font-size:13px;border-left:4px solid var(--bar)}.note.bad{border-left-color:var(--r);color:#a32024}
+.emp.drop:after{content:"Drop the Excel file here";position:fixed;inset:10px;border:3px dashed var(--bar);border-radius:14px;background:rgba(123,94,167,.12);display:grid;place-items:center;font-size:22px;font-weight:700;color:var(--navy);z-index:60;pointer-events:none}
+.bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
+.sr{display:flex;align-items:center;gap:8px;flex:1 1 280px;max-width:460px;border:1px solid #cfc6e6;border-radius:8px;background:#fff;padding:0 10px}
+.sr input{flex:1;border:0;outline:0;font:inherit;padding:8px 0;background:transparent;min-width:0}.sr:focus-within{border-color:var(--sel2);box-shadow:0 0 0 3px rgba(74,58,148,.15)}
+.clr{border:0;background:none;color:var(--mut);cursor:pointer;font-size:14px}
+.rp{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--mut)}.cnt{margin-left:auto;font-size:12.5px;color:var(--mut)}
+.pg{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.pg button{min-width:34px;border:1px solid #cfc6e6;background:#fff;color:var(--sel2);border-radius:6px;padding:6px 10px;font:inherit;font-size:13px;cursor:pointer}
+.pg button.on{background:var(--sel2);color:#fff;border-color:var(--sel2)}.pg button:disabled{opacity:.45;cursor:default}.pg .dots{padding:6px 4px;color:var(--mut)}
 @media(max-width:1100px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.opgrid{grid-template-columns:minmax(0,1fr)}.dl{grid-template-columns:100px 1fr}}
 `;
