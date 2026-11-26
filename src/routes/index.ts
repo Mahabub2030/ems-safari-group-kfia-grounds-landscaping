@@ -15,6 +15,8 @@ import EmployeeDetails from "@/pages/EmployeeDetails";
 import Expiration from "@/pages/Expirations";
 import Vacation from "@/pages/Vacation";
 import PdfUploadSplit from "@/pages/Pdfuploadsplit";
+import file from "@/pages/file";
+import EmployeesView from "@/pages/EmployeesView";
 
 export const router = createBrowserRouter([
   {
@@ -52,6 +54,14 @@ export const router = createBrowserRouter([
       {
         path: "pdfuploadsplit",
         Component: PdfUploadSplit,
+      },
+      {
+        path: "EmployeesView",
+        Component: EmployeesView,
+      },
+      {
+        path: "file",
+        Component: file,
       },
 
       {

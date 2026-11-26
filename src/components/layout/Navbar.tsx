@@ -84,8 +84,10 @@ const defaultNavigationLinks: NavbarNavLink[] = [
   { href: "/Dashboard", label: "Dashboard" },
   { href: "/Vacation", label: "Vacation" },
   { href: "/EmployeeDocuments", label: "Documents" },
-  { href: "/AboutOperations", label: "AboutOperations" },
+  // { href: "/AboutOperations", label: "AboutOperations" },
   { href: "/pdfuploadsplit", label: "pdfuploadsplit" },
+  { href: "/file", label: "file" },
+  { href: "/EmployeesView", label: "EmployeesView" },
 ];
 
 export const Navbar = React.forwardRef<HTMLElement, NavbarProps>(
