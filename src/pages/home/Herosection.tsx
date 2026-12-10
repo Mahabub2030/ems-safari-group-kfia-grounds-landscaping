@@ -5,16 +5,16 @@ import { useCallback, useEffect, useState } from "react";
 
 const carouselImages = [
   "https://pbs.twimg.com/media/GMSGUTUX0AAHqC7?format=jpg&name=medium",
-  "https://kfia.sa/-/media/Project/Daco-Digital-Channels/KFIA/Driving-Directions-Banner.jpg?h=418&iar=0&w=1120&hash=934B8B07F45C7313C4E84754B4E88ECA",
-  // "https://i.ytimg.com/vi/a6L9xA-WPag/maxresdefault.jpg",
-  // bg,
+  // "https://kfia.sa/-/media/Project/Daco-Digital-Channels/KFIA/Driving-Directions-Banner.jpg?h=418&iar=0&w=1120&hash=934B8B07F45C7313C4E84754B4E88ECA",
   "https://i.ytimg.com/vi/a6L9xA-WPag/maxresdefault.jpg",
-  "https://mahabub2030.github.io/KFIAPROJICET/img/Nabatat_BG.jpg",
-  "https://alwofod.sa/wp-content/uploads/2024/02/Receiving-passengers.jpg",
+  // bg,
+  "https://afm-div.com/wp-content/uploads/2026/10/Dammam-Airport-Excellence-Portal-at-Sunrise.png",
+  // "https://mahabub2030.github.io/KFIAPROJICET/img/Nabatat_BG.jpg",
+  // "https://alwofod.sa/wp-content/uploads/2024/02/Receiving-passengers.jpg",
 ];
 
 export default function Herosections() {
-  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [
+  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: false }, [
     Autoplay({ delay: 4000, stopOnInteraction: false }),
   ]);
   const [selectedIndex, setSelectedIndex] = useState(0);

@@ -375,10 +375,7 @@ export default function EmployeesView({ employees, url, saveUrl = "/api/employee
         try { localStorage.removeItem(LSK); } catch { /* ignore */ }
       } catch {
         try { localStorage.setItem(LSK, JSON.stringify(next)); } catch { /* storage full / blocked – still works */ }
-        const a = document.createElement("a");
-        a.href = URL.createObjectURL(new Blob([JSON.stringify(r.list, null, 2)], { type: "application/json" }));
-        a.download = "employees.json"; a.click(); URL.revokeObjectURL(a.href);
-        saved = "could not save to the data folder (save plugin not running), so employees.json was downloaded – put it in public/data/";
+        saved = "not saved to the data folder (save plugin not running) – click “⬇ JSON” if you want the file";
       }
       setView("table"); setQ(""); setGroup(""); setCompany(""); setStatus("");
       setNote({ t: `Updated from ${file.name}: ${r.list.length} employees read from sheet “${r.sheet}”` + (r.skipped ? ` · ${r.skipped} row(s) skipped (no name)` : "") + (r.unknownCols.length ? ` · ignored columns: ${r.unknownCols.join(", ")}` : "") + (r.missing.length ? ` · no column found for: ${r.missing.join(", ")}${r.missing.includes("Status") ? " (everyone is set to Active)" : ""}` : "") + ` · ${saved}.` });
@@ -389,7 +386,7 @@ export default function EmployeesView({ employees, url, saveUrl = "/api/employee
   const useOriginal = () => { try { localStorage.removeItem(LSK); } catch { /* ignore */ } setUp(null); setNote({ t: "Back to the original data." }); };
   const downloadJson = () => {
     const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([JSON.stringify(P, null, 2)], { type: "application/json" }));
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(all, null, 2)], { type: "application/json" }));  // same list that is saved to the data folder
     a.download = "employees.json"; a.click(); URL.revokeObjectURL(a.href);
   };
 
@@ -451,7 +448,7 @@ export default function EmployeesView({ employees, url, saveUrl = "/api/employee
               <button className="xb" disabled={busy} onClick={() => document.getElementById("emp-xf")?.click()} title="Choose an .xlsx file, or drop it anywhere on this page">
                 {busy ? "Reading…" : "⬆ Update from Excel"}
               </button>
-              <button className="xb alt" disabled={!P.length} onClick={downloadJson} title="Save the current list as employees.json">⬇ JSON</button>
+              <button className="xb alt" disabled={!all.length} onClick={downloadJson} title="Download the current list as employees.json">⬇ JSON</button>
               <div className="tg">
                 <button className={view === "cards" ? "on" : ""} onClick={() => setView("cards")}>Flip cards</button>
                 <button className={view === "table" ? "on" : ""} onClick={() => setView("table")}>Table</button>

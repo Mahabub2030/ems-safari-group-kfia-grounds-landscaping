@@ -119,7 +119,7 @@
     "applyDate": "",
     "leaveDate": "2026-08-24",
     "returnDate": "2026-09-23",
-    "joiningDate": "",
+    "joiningDate": "08-Nov-2026",
     "visaStatus": "",
     "guaranteeFormStatus": "",
     "ticketStatus": "",
@@ -127,7 +127,7 @@
     "usedDays": "",
     "pendingDays": "",
     "remainingDays": "",
-    "remark": "On Vacation"
+    "remark": "returned"
   },
   {
     "_id": "6",
@@ -171,7 +171,7 @@
     "applyDate": "",
     "leaveDate": "2026-08-29",
     "returnDate": "2026-09-27",
-    "joiningDate": "",
+    "joiningDate": "08-Nov-2026",
     "visaStatus": "",
     "guaranteeFormStatus": "",
     "ticketStatus": "",
@@ -179,7 +179,7 @@
     "usedDays": "",
     "pendingDays": "",
     "remainingDays": "",
-    "remark": "On Vacation"
+    "remark": "returned"
   },
   {
     "_id": "8",
@@ -271,11 +271,11 @@
     "group": "Nursery",
     "nationality": "Non-Saudi",
     "vacationType": "Emergency",
-    "status": "ON_LEAVE",
+    "status": "returned",
     "applyDate": "27-Oct-2026",
     "leaveDate": "27-Oct-2026",
     "returnDate": "11-Nov-2026",
-    "joiningDate": "",
+    "joiningDate": "24-Nov-2026",
     "visaStatus": "",
     "guaranteeFormStatus": "",
     "ticketStatus": "",
@@ -283,7 +283,7 @@
     "usedDays": "",
     "pendingDays": "",
     "remainingDays": "",
-    "remark": ""
+    "remark":"returned"
   },
   {
     "_id": "12",
@@ -297,10 +297,10 @@
     "group": "Fleet Management",
     "nationality": "Non-Saudi",
     "vacationType": "Emergency",
-    "status": "Pending",
+    "status": "returned",
     "applyDate": "03-Nov-2026",
     "leaveDate": "17-Nov-2026",
-    "returnDate": "",
+    "returnDate": "08-Nov-2026",
     "joiningDate": "",
     "visaStatus": "",
     "guaranteeFormStatus": "",
@@ -309,7 +309,7 @@
     "usedDays": "",
     "pendingDays": "",
     "remainingDays": "",
-    "remark": ""
+    "remark": "returned"
   },
   {
     "_id": "13",
@@ -323,7 +323,7 @@
     "group": "Landscaping",
     "nationality": "Non-Saudi",
     "vacationType": "Emergency",
-    "status": "Pending",
+    "status": "Cencelled",
     "applyDate": "27-Oct-2026",
     "leaveDate": "01-Nov-2026",
     "returnDate": "21-Nov-2026",
@@ -335,11 +335,37 @@
     "usedDays": "",
     "pendingDays": "",
     "remainingDays": "",
-    "remark": ""
+    "remark": "Cencelled"
   },
   {
     "_id": "14",
     "serialNo": 14,
+    "employeeId": "68574",
+    "emdId": "68574",
+    "iqamaNumber": "",
+    "name":"SALAH UDDIN CHOWDRY",
+    "email": "",
+    "jobTitle": "Supervisor",
+    "group": "Pest Control",
+    "nationality": "Non-Saudi",
+    "vacationType": "Emergency",
+    "status": "Pending",
+    "applyDate": "02-Nov-2026",
+    "leaveDate": "10-Nov-2026",
+    "returnDate": "30-Nov-2026",
+    "joiningDate": "",
+    "visaStatus": "",
+    "guaranteeFormStatus": "",
+    "ticketStatus": "",
+    "totalAllowance": "",
+    "usedDays": "",
+    "pendingDays": "",
+    "remainingDays": "",
+    "remark": ""
+  },
+  {
+    "_id": "15",
+    "serialNo": 15,
     "employeeId": "68574",
     "emdId": "68574",
     "iqamaNumber": "",

@@ -11,15 +11,17 @@ import {
  SelectTrigger,
  SelectValue,
 } from "@/components/ui/select";
-import employeesJson from "@/data/employees.json";
+import employeesJson from "@/data/employees.json"
+import { USE_MOCK } from "@/hooks/useEmployees";
 import { useGetAllEmployeesQuery } from "@/redux/features/employees/employees.api";
 import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
-import { Briefcase, Building2, Download, Edit, Eye, FileText, MapPin, MoreHorizontal, Plane, Power, Trash2Icon, UserCheck, Users, UserX } from "lucide-react";
-import { useMemo, useState } from "react";
+import { Briefcase, Building2, Camera, CalendarDays, Download, Edit, Eye, FileText, ImageOff, ImagePlus, LayoutGrid, List, MapPin, MoreHorizontal, Plane, Power, Trash2Icon, UserCheck, Users, UserX } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import * as XLSX from "xlsx";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "../ui/dropdown-menu";
+import { deletePhoto, loadPhotos, photoKey, savePhotos, toPhoto } from "@/hooks/employeePhotos";
 
 /* -------------------------------------------------------------------------- */
 /*  Types                                                                      */
@@ -68,7 +70,7 @@ interface IEmployeesResponse {
 
 // true  = read from src/data/employees.json (no backend needed)
 // false = read from the API (useGetAllEmployeesQuery)
-const USE_MOCK = true;
+// USE_MOCK now comes from "@/hooks/useEmployees" – ONE switch for the list page AND the details page.
 
 const MOCK_RESPONSE: IEmployeesResponse = {
  data: employeesJson as unknown as IEmployee[],
@@ -131,6 +133,67 @@ const initials = (name: string) =>
   .map((part) => part[0])
   .join("")
   .toUpperCase();
+
+/* >>>>>>>>>> NEW: employee card helpers <<<<<<<<<< */
+// status text colour on the card (same idea as the dashboard: green / amber / red)
+const statusText: Record<string, string> = {
+ ACTIVE: "emp-ok",
+ ON_LEAVE: "emp-am",
+ TERMINATED: "emp-rd",
+ INACTIVE: "emp-gy",
+};
+
+/* Flip-card style copied from the Fleet Dashboard "Operators" cards.
+   Plain CSS (scoped with the emp- prefix) so it looks the same whatever your Tailwind setup is. */
+const EMP_CARD_CSS = `
+.emp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.emp-wrap{position:relative}
+.emp-flip{perspective:1100px;cursor:pointer;height:356px;outline:none;border-radius:14px}
+.emp-flip:focus-visible{box-shadow:0 0 0 3px rgba(123,94,167,.45)}
+.emp-in{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+@media (hover:hover){.emp-flip:hover .emp-in{transform:rotateY(180deg)}}
+.emp-flip.on .emp-in,.emp-flip:focus-visible .emp-in{transform:rotateY(180deg)}
+.emp-face{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:14px;border:1px solid #e1dbef;padding:16px;display:flex;flex-direction:column;gap:7px;overflow:hidden;box-shadow:0 3px 0 #e2dbf0,0 14px 24px -16px rgba(43,33,105,.55)}
+.emp-front{background:linear-gradient(180deg,#ece6f8 0,#fff 46%);align-items:center;text-align:center}
+.emp-back{gap:5px;transform:rotateY(180deg);background:linear-gradient(160deg,#2b2169 0%,#4a3a94 100%);color:#fff;border-color:#2b2169}
+.emp-ph{width:92px;height:112px;object-fit:cover;border-radius:12px;border:3px solid #fff;box-shadow:0 10px 20px -10px rgba(43,33,105,.65);flex:none}
+.emp-ph.ini{display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700;color:#fff;background:linear-gradient(140deg,#8c70c2,#4a3a94)}
+.emp-no{position:absolute;top:12px;left:14px;font:600 11px ui-monospace,Consolas,monospace;color:#7b6fa3}
+.emp-name{font-weight:700;font-size:15px;color:#2b2169;line-height:1.25;margin-top:2px}
+.emp-oid{font-size:12px;color:#64607a}.emp-oid b{font-family:ui-monospace,Consolas,monospace;color:#2a2740;font-weight:600}
+.emp-rcs{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+.emp-rc{font-size:11.5px;background:#fff;border:1px solid #d6cdee;color:#2b2169;border-radius:999px;padding:2px 9px;box-shadow:0 1px 0 #e6e0f2;text-transform:capitalize}
+.emp-fv{font-size:12px;color:#64607a;display:flex;align-items:center;gap:5px}.emp-fv svg{color:#7b5ea7;width:14px;height:14px}
+.emp-val{margin-top:auto;width:100%;font-size:11.5px;color:#64607a;text-align:left}
+.emp-vt{display:flex;justify-content:space-between;gap:6px}.emp-vt b{color:#1b9a42}.emp-vt b.emp-am{color:#c27c00}.emp-vt b.emp-rd{color:#e5383b}.emp-vt b.emp-gy{color:#64748b}
+.emp-back h5{margin:0;font-size:14px;line-height:1.3;padding-right:26px}.emp-sb{font-size:11.5px;color:#cfc4ee;text-transform:capitalize;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.emp-ci{border-top:1px solid rgba(255,255,255,.18);padding-top:5px;font-size:11.5px;line-height:1.45;color:#e7e0f7}
+.emp-ci b{display:block;color:#fff;font-weight:600}.emp-ci span{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;word-break:break-all}
+.emp-ci.rm{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.emp-go{margin-top:auto;font-size:12px;color:#fff;font-weight:600;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:6px 10px;text-align:center}
+.emp-act{position:absolute;top:8px;right:8px;z-index:5}
+.emp-hint{font-size:12px;color:#64607a;margin-top:2px}
+/* dark theme */
+.dark .emp-front{background:linear-gradient(180deg,#2a2450 0,#17142e 46%);border-color:#3a3367}
+.dark .emp-name{color:#ece8ff}.dark .emp-oid,.dark .emp-fv,.dark .emp-val{color:#aaa4c8}.dark .emp-oid b{color:#fff}
+.dark .emp-rc{background:#241f45;border-color:#3d3670;color:#e4defa}.dark .emp-no{color:#9a92c4}
+@media(max-width:600px){.emp-grid{grid-template-columns:minmax(0,1fr)}}
+`;
+
+/* >>>>>>>>>> NEW: employee photos (helpers live in @/hooks/employeePhotos) <<<<<<<<<< */
+const keyify = (v: unknown) => String(v ?? "").toLowerCase().replace(/[^a-z0-9]/g, "");
+/* >>>>>>>>>> END NEW <<<<<<<<<< */
+
+/** 1 2 3 4 5 … 25  |  1 … 11 [12] 13 … 25  |  1 … 21 22 23 24 25 */
+const pageNums = (cur: number, pages: number): (number | "…")[] => {
+ const range = (a: number, b: number) =>
+  Array.from({ length: b - a + 1 }, (_, i) => a + i);
+ if (pages <= 7) return range(1, pages);
+ if (cur <= 4) return [...range(1, 5), "…", pages];
+ if (cur >= pages - 3) return [1, "…", ...range(pages - 4, pages)];
+ return [1, "…", cur - 1, cur, cur + 1, "…", pages];
+};
+/* >>>>>>>>>> END NEW <<<<<<<<<< */
 
 /** Case/space-insensitive key so "labor" and "Labor" are treated as the same value. */
 const norm = (s?: string | null) => (s ?? "").trim().toLowerCase();
@@ -200,6 +263,30 @@ export default function Employees() {
  const [companyFilter, setCompanyFilter] = useState("all");
  const [pageSize, setPageSize] = useState(10); // 0 = show all
  const [page, setPage] = useState(1);
+/* >>>>>>>>>> NEW: photos state <<<<<<<<<< */
+ const [photos, setPhotos] = useState<Record<string, string>>({});
+ const photoTarget = useRef<IEmployee | null>(null); // employee chosen in the ⋯ menu
+ const onePhotoInput = useRef<HTMLInputElement>(null);
+ const bulkPhotoInput = useRef<HTMLInputElement>(null);
+ useEffect(() => {
+  loadPhotos().then(setPhotos).catch(() => { /* private mode etc. – photos just won't be remembered */ });
+ }, []);
+ const photoOf = (e: IEmployee) => photos[photoKey(e)] || e.images?.[0] || "";
+ /* >>>>>>>>>> END NEW <<<<<<<<<< */
+ const [flippedId, setFlippedId] = useState<string | null>(null); // touch screens: 1st tap turns the card, 2nd opens it
+ /* >>>>>>>>>> NEW: cards / table switch (remembered in this browser) <<<<<<<<<< */
+ const [view, setViewState] = useState<"cards" | "table">(() => {
+  try {
+   return localStorage.getItem("employees-view") === "table" ? "table" : "cards";
+  } catch {
+   return "cards";
+  }
+ });
+ const setView = (v: "cards" | "table") => {
+  setViewState(v);
+  try { localStorage.setItem("employees-view", v); } catch { /* ignore */ }
+ };
+ /* >>>>>>>>>> END NEW <<<<<<<<<< */
 
 
  /* ----- Action Handlers ----- */
@@ -229,6 +316,119 @@ export default function Employees() {
   }
  };
 
+
+ /* >>>>>>>>>> NEW: the action button, shared by the table and the cards <<<<<<<<<< */
+ const rememberPhotos = async (items: [string, string][]) => {
+  setPhotos((p) => ({ ...p, ...Object.fromEntries(items) }));
+  try {
+   await savePhotos(items);
+  } catch {
+   toast.error("Photo shown, but this browser could not save it for next time");
+  }
+ };
+
+ const addOnePhoto = async (file?: File) => {
+  const e = photoTarget.current;
+  if (!file || !e) return;
+  if (!file.type.startsWith("image/")) return void toast.error("Please choose an image (JPG, PNG, WEBP)");
+  try {
+   await rememberPhotos([[photoKey(e), await toPhoto(file)]]);
+   toast.success(`Photo updated for ${e.name}`);
+  } catch (err) {
+   toast.error(`Could not use this picture: ${err instanceof Error ? err.message : "error"}`);
+  }
+ };
+
+ /** many pictures at once – file name = Employee ID, ID/Iqama, DACO ID or full name (e.g. 67621.jpg) */
+ const addManyPhotos = async (files: FileList | null) => {
+  if (!files?.length) return;
+  const lookup = new Map<string, IEmployee>();
+  employees.forEach((e) => {
+   [e.employeeId, e.idNumber, e.dacoId, e.name].forEach((v) => {
+    const k = keyify(v);
+    if (k && !lookup.has(k)) lookup.set(k, e);
+   });
+  });
+  const items: [string, string][] = [];
+  const unmatched: string[] = [];
+  let bad = 0;
+  for (const f of Array.from(files)) {
+   const base = f.name.replace(/\.[^.]+$/, "");
+   const emp = lookup.get(keyify(base));
+   if (!emp) { unmatched.push(f.name); continue; }
+   try { items.push([photoKey(emp), await toPhoto(f)]); } catch { bad++; }
+  }
+  if (items.length) await rememberPhotos(items);
+  if (items.length) toast.success(`${items.length} photo${items.length > 1 ? "s" : ""} added`);
+  if (unmatched.length || bad)
+   toast.error(
+    `${unmatched.length + bad} file(s) not used` +
+     (unmatched.length ? ` – no employee for: ${unmatched.slice(0, 4).join(", ")}${unmatched.length > 4 ? " …" : ""}` : "") +
+     (bad ? ` · ${bad} not readable as image` : ""),
+   );
+ };
+
+ const removePhoto = async (e: IEmployee) => {
+  setPhotos((p) => { const n = { ...p }; delete n[photoKey(e)]; return n; });
+  try { await deletePhoto(photoKey(e)); } catch { /* ignore */ }
+  toast.success(`Photo removed for ${e.name}`);
+ };
+
+ const renderActions = (e: IEmployee) => (
+  <DropdownMenu>
+       <DropdownMenuTrigger asChild>
+        <Button variant="ghost" className="h-8 w-8 p-0">
+         <span className="sr-only">Open action menu</span>
+         <MoreHorizontal className="h-4 w-4" />
+        </Button>
+       </DropdownMenuTrigger>
+       <DropdownMenuContent align="end" className="w-[160px]">
+        <DropdownMenuLabel>Actions</DropdownMenuLabel>
+        <DropdownMenuItem onClick={() => handleViewDetails(e)}>
+         <Eye className="mr-2 h-4 w-4 text-muted-foreground" />
+         View Details
+        </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => handleEdit(e)}>
+         <Edit className="mr-2 h-4 w-4 text-blue-500" />
+         Edit Profile
+        </DropdownMenuItem>
+        <DropdownMenuItem onClick={() => handleToggleStatus(e)}>
+         <Power className="mr-2 h-4 w-4 text-amber-500" />
+         Toggle Status
+        </DropdownMenuItem>
+        <DropdownMenuItem
+         onClick={() => {
+          photoTarget.current = e;
+          onePhotoInput.current?.click();
+         }}
+        >
+         <Camera className="mr-2 h-4 w-4 text-violet-500" />
+         {photoOf(e) ? "Change Photo" : "Add Photo"}
+        </DropdownMenuItem>
+        {photos[photoKey(e)] && (
+         <DropdownMenuItem onClick={() => removePhoto(e)}>
+          <ImageOff className="mr-2 h-4 w-4 text-muted-foreground" />
+          Remove Photo
+         </DropdownMenuItem>
+        )}
+        <DropdownMenuSeparator />
+        <DropdownMenuItem
+         onClick={() => handleDelete(e)}
+         className="text-destructive focus:text-destructive"
+        >
+         <Trash2Icon className="mr-2 h-4 w-4" />
+         Delete Record
+        </DropdownMenuItem>
+       </DropdownMenuContent>
+      </DropdownMenu>)
+ /* >>>>>>>>>> END NEW <<<<<<<<<< */
+
+ const canHover =
+  typeof window !== "undefined" && !!window.matchMedia?.("(hover:hover)").matches;
+ const onCardClick = (e: IEmployee) => {
+  if (!canHover && flippedId !== e._id) return setFlippedId(e._id);
+  handleViewDetails(e);
+ };
 
  /* ----- dropdown options built from the data ----- */
 
@@ -265,12 +465,40 @@ export default function Employees() {
   };
  }, [employees]);
 
+ /* >>>>>>>>>> CHANGED: card style (gradient, round icon, % of all records) <<<<<<<<<< */
+ const pct = (n: number) => {
+  if (!employees.length || !n) return "0%";
+  const p = Math.round((n / employees.length) * 100);
+  return p === 0 ? "<1%" : `${p}%`;
+ };
+
  const statCards = [
-  { label: "Total Employees", value: stats.total, hint: "Excluding inactive", icon: Users, color: "text-primary bg-primary/10 border-primary/20", filter: "all" },
-  { label: "Active", value: stats.active, hint: "Currently working", icon: UserCheck, color: "text-emerald-600 bg-emerald-500/10 border-emerald-500/20", filter: "ACTIVE" },
-  { label: "On Vacation", value: stats.onLeave, hint: "Currently on leave", icon: Plane, color: "text-amber-600 bg-amber-500/10 border-amber-500/20", filter: "ON_LEAVE" },
-  { label: "Inactive", value: stats.inactive, hint: "Not counted in total", icon: UserX, color: "text-slate-600 bg-slate-500/10 border-slate-500/20", filter: "INACTIVE" },
+  {
+   label: "Total Employees", value: stats.total, hint: "Excluding inactive", badge: pct(stats.total),
+   icon: Users, filter: "all",
+   card: "to-primary/10 border-primary/15 border-b-primary/30",
+   iconBg: "bg-primary", badgeColor: "text-primary",
+  },
+  {
+   label: "Active", value: stats.active, hint: "Currently working", badge: pct(stats.active),
+   icon: UserCheck, filter: "ACTIVE",
+   card: "to-emerald-500/10 border-emerald-500/15 border-b-emerald-500/40",
+   iconBg: "bg-emerald-500", badgeColor: "text-emerald-600 dark:text-emerald-400",
+  },
+  {
+   label: "On Vacation", value: stats.onLeave, hint: "Currently on leave", badge: pct(stats.onLeave),
+   icon: Plane, filter: "ON_LEAVE",
+   card: "to-amber-500/10 border-amber-500/15 border-b-amber-500/40",
+   iconBg: "bg-amber-500", badgeColor: "text-amber-600 dark:text-amber-400",
+  },
+  {
+   label: "Inactive", value: stats.inactive, hint: "Not counted in total", badge: pct(stats.inactive),
+   icon: UserX, filter: "INACTIVE",
+   card: "to-slate-500/10 border-slate-500/15 border-b-slate-500/40",
+   iconBg: "bg-slate-500", badgeColor: "text-slate-600 dark:text-slate-400",
+  },
  ];
+ /* >>>>>>>>>> END CHANGED <<<<<<<<<< */
 
  /* ----- filtering ----- */
 
@@ -334,6 +562,11 @@ export default function Employees() {
  }, [filtered, page, pageSize]);
 
  const resetPage = () => setPage(1);
+ /* >>>>>>>>>> NEW: page numbers for the cards view <<<<<<<<<< */
+ const totalPages =
+  pageSize === 0 ? 1 : Math.max(1, Math.ceil(filtered.length / pageSize));
+ const safePage = Math.min(page, totalPages);
+ /* >>>>>>>>>> END NEW <<<<<<<<<< */
 
  /* ----- exports (always export the filtered set, not just this page) ----- */
 
@@ -456,9 +689,9 @@ export default function Employees() {
    label: "Employee",
    render: (e) => (
     <div className="flex items-center gap-2.5 min-w-[190px]">
-     {e.images?.[0] ? (
+     {photoOf(e) ? (
       <img
-       src={e.images[0]}
+       src={photoOf(e)}
        alt={e.name}
        className="h-8 w-8 rounded-full object-cover shrink-0 border border-border"
       />
@@ -583,39 +816,7 @@ export default function Employees() {
   {
    key: "actions",
    label: "Actions",
-   render: (e) => (
-    <DropdownMenu>
-     <DropdownMenuTrigger asChild>
-      <Button variant="ghost" className="h-8 w-8 p-0">
-       <span className="sr-only">Open action menu</span>
-       <MoreHorizontal className="h-4 w-4" />
-      </Button>
-     </DropdownMenuTrigger>
-     <DropdownMenuContent align="end" className="w-[160px]">
-      <DropdownMenuLabel>Actions</DropdownMenuLabel>
-      <DropdownMenuItem onClick={() => handleViewDetails(e)}>
-       <Eye className="mr-2 h-4 w-4 text-muted-foreground" />
-       View Details
-      </DropdownMenuItem>
-      <DropdownMenuItem onClick={() => handleEdit(e)}>
-       <Edit className="mr-2 h-4 w-4 text-blue-500" />
-       Edit Profile
-      </DropdownMenuItem>
-      <DropdownMenuItem onClick={() => handleToggleStatus(e)}>
-       <Power className="mr-2 h-4 w-4 text-amber-500" />
-       Toggle Status
-      </DropdownMenuItem>
-      <DropdownMenuSeparator />
-      <DropdownMenuItem
-       onClick={() => handleDelete(e)}
-       className="text-destructive focus:text-destructive"
-      >
-       <Trash2Icon className="mr-2 h-4 w-4" />
-       Delete Record
-      </DropdownMenuItem>
-     </DropdownMenuContent>
-    </DropdownMenu>
-   ),
+   render: (e) => renderActions(e),
   },
  ];
 
@@ -659,9 +860,11 @@ export default function Employees() {
    </div>
 
    {/* Summary cards */}
+   {/* >>>>>>>>>> CHANGED: employee card style <<<<<<<<<< */}
    <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
     {statCards.map((c) => {
      const Icon = c.icon;
+     const selected = statusFilter === c.filter && c.filter !== "all";
      return (
       <button
        key={c.label}
@@ -670,21 +873,24 @@ export default function Employees() {
         setStatusFilter(c.filter);
         resetPage();
        }}
-       className={`text-left bg-card border rounded-xl shadow-sm p-4 flex items-center gap-3 transition hover:shadow-md ${statusFilter === c.filter && c.filter !== "all" ? "ring-2 ring-primary/40" : ""
-        }`}
+       className={`group text-left rounded-xl border border-b-[3px] bg-gradient-to-b from-card ${c.card} p-4 min-h-[92px] flex items-center gap-3.5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 ${selected ? "ring-2 ring-primary/50" : ""}`}
       >
-       <div className={`h-10 w-10 rounded-lg border flex items-center justify-center shrink-0 ${c.color}`}>
+       <div className={`h-11 w-11 rounded-full flex items-center justify-center shrink-0 text-white shadow-md transition-transform duration-200 group-hover:scale-105 ${c.iconBg}`}>
         <Icon className="h-5 w-5" />
        </div>
-       <div>
-        <p className="text-2xl font-bold leading-none">{c.value}</p>
-        <p className="text-xs font-medium mt-1.5">{c.label}</p>
-        <p className="text-[11px] text-muted-foreground">{c.hint}</p>
+       <div className="min-w-0 flex-1">
+        <p className="text-[13px] font-semibold leading-tight">{c.label}</p>
+        <div className="flex items-baseline justify-between gap-2 mt-1">
+         <span className="text-3xl font-bold leading-none tracking-tight">{c.value}</span>
+         <span className={`text-xs font-bold ${c.badgeColor}`}>{c.badge}</span>
+        </div>
+        <p className="text-[11px] text-muted-foreground mt-1.5 truncate">{c.hint}</p>
        </div>
       </button>
      );
     })}
    </div>
+   {/* >>>>>>>>>> END CHANGED <<<<<<<<<< */}
 
    {isPartial && (
     <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-xs text-amber-700 dark:text-amber-400">
@@ -696,7 +902,57 @@ export default function Employees() {
 
    {/* Filter bar */}
    <div className="flex flex-wrap items-center justify-between gap-3 bg-card p-3 border rounded-xl shadow-sm">
-    <div className="flex items-center gap-2 text-xs text-muted-foreground">
+    <div className="flex items-center gap-3 text-xs text-muted-foreground">
+     {/* >>>>>>>>>> NEW: Cards / Table switch <<<<<<<<<< */}
+     <div className="inline-flex rounded-md border bg-background p-0.5">
+      {([
+       ["cards", "Cards", LayoutGrid],
+       ["table", "Table", List],
+      ] as const).map(([v, label, Icon]) => (
+       <button
+        key={v}
+        type="button"
+        onClick={() => setView(v)}
+        aria-pressed={view === v}
+        className={`inline-flex items-center gap-1.5 rounded px-2.5 h-7 text-xs font-medium transition ${view === v ? "bg-primary text-primary-foreground shadow-sm" : "text-muted-foreground hover:text-foreground"}`}
+       >
+        <Icon className="h-3.5 w-3.5" /> {label}
+       </button>
+      ))}
+     </div>
+     {/* >>>>>>>>>> END NEW <<<<<<<<<< */}
+     {/* >>>>>>>>>> NEW: add many photos at once <<<<<<<<<< */}
+     <Button
+      variant="outline"
+      size="sm"
+      className="h-8 text-xs"
+      onClick={() => bulkPhotoInput.current?.click()}
+      title="Choose many pictures. Name each file with the Employee ID, e.g. 67621.jpg"
+     >
+      <ImagePlus className="h-3.5 w-3.5 mr-1.5" /> Add photos
+     </Button>
+     <input
+      ref={bulkPhotoInput}
+      type="file"
+      accept="image/*"
+      multiple
+      hidden
+      onChange={(ev) => {
+       addManyPhotos(ev.target.files);
+       ev.target.value = "";
+      }}
+     />
+     <input
+      ref={onePhotoInput}
+      type="file"
+      accept="image/*"
+      hidden
+      onChange={(ev) => {
+       addOnePhoto(ev.target.files?.[0]);
+       ev.target.value = "";
+      }}
+     />
+     {/* >>>>>>>>>> END NEW <<<<<<<<<< */}
      <span>Rows per page</span>
      <Select
       value={String(pageSize)}
@@ -782,54 +1038,249 @@ export default function Employees() {
     </div>
    </div>
 
-   {/* Table */}
-   <div className="border rounded-xl shadow-sm bg-card overflow-hidden">
-    <div className="w-full overflow-x-auto">
-     <DataTable<IEmployee>
-      data={paginated}
-      columns={columns}
-      rowKey={(e) => e._id}
-      search={search}
-      onSearchChange={(v) => {
-       setSearch(v);
-       resetPage();
-      }}
-      searchPlaceholder="Search name, ID, iqama, position, department, remark…"
-      filterValue={statusFilter}
-      onFilterChange={(v) => {
-       setStatusFilter(v);
-       resetPage();
-      }}
-      filterOptions={statusFilterOptions}
-      filterPlaceholder="All statuses"
-      page={page}
-      pageSize={pageSize === 0 ? filtered.length || 1 : pageSize}
-      total={filtered.length}
-      onPageChange={setPage}
-      emptyMessage="No employees match these filters"
-      actions={
-       <div className="flex items-center gap-2">
-        <Button
-         variant="outline"
-         size="sm"
-         onClick={exportExcel}
-         className="h-8 text-xs"
-        >
-         <Download className="h-3.5 w-3.5 mr-1.5" /> Excel
-        </Button>
-        <Button
-         variant="outline"
-         size="sm"
-         onClick={exportPDF}
-         className="h-8 text-xs"
-        >
-         <FileText className="h-3.5 w-3.5 mr-1.5" /> PDF
-        </Button>
+   {/* >>>>>>>>>> NEW: employee cards <<<<<<<<<< */}
+   {view === "cards" ? (
+    <div className="space-y-4">
+     {/* toolbar */}
+     <div className="flex flex-wrap items-center justify-between gap-3 bg-card p-3 border rounded-xl shadow-sm">
+      <input
+       type="search"
+       value={search}
+       onChange={(ev) => {
+        setSearch(ev.target.value);
+        resetPage();
+       }}
+       placeholder="Search name, ID, iqama, position, department, remark…"
+       aria-label="Search employees"
+       className="h-8 w-full sm:w-80 rounded-md border bg-background px-3 text-xs outline-none focus-visible:ring-2 focus-visible:ring-primary/40"
+      />
+      <div className="flex items-center gap-2">
+       <Select
+        value={statusFilter}
+        onValueChange={(v) => {
+         setStatusFilter(v);
+         resetPage();
+        }}
+       >
+        <SelectTrigger className="h-8 text-xs w-[130px]">
+         <SelectValue placeholder="All statuses" />
+        </SelectTrigger>
+        <SelectContent>
+         <SelectItem value="all">All statuses</SelectItem>
+         {statusFilterOptions.map((o) => (
+          <SelectItem key={o.value} value={o.value}>
+           {o.label}
+          </SelectItem>
+         ))}
+        </SelectContent>
+       </Select>
+       <Button variant="outline" size="sm" onClick={exportExcel} className="h-8 text-xs">
+        <Download className="h-3.5 w-3.5 mr-1.5" /> Excel
+       </Button>
+       <Button variant="outline" size="sm" onClick={exportPDF} className="h-8 text-xs">
+        <FileText className="h-3.5 w-3.5 mr-1.5" /> PDF
+       </Button>
+      </div>
+     </div>
+
+     {/* cards – same style as the fleet dashboard flip cards */}
+     <style>{EMP_CARD_CSS}</style>
+     {paginated.length === 0 ? (
+      <div className="rounded-xl border bg-card p-10 text-center text-sm text-muted-foreground">
+       No employees match these filters
+      </div>
+     ) : (
+      <>
+       <div className="emp-grid">
+        {paginated.map((e) => {
+         const sr = serialMap.get(e._id);
+         const remark = cleanRemark(e.remark);
+         return (
+          <div key={e._id} className="emp-wrap">
+           <div
+            className={`emp-flip${flippedId === e._id ? " on" : ""}`}
+            tabIndex={0}
+            role="button"
+            aria-label={`${e.name}, ${e.jobTitle ?? ""}. Open details`}
+            onClick={() => onCardClick(e)}
+            onKeyDown={(ev) => {
+             if (ev.key === "Enter") handleViewDetails(e);
+            }}
+           >
+            <div className="emp-in">
+             {/* front */}
+             <div className="emp-face emp-front">
+              <span className="emp-no">{sr ? `#${sr}` : "#--"}</span>
+              {photoOf(e) ? (
+               <img className="emp-ph" src={photoOf(e)} alt="" loading="lazy" />
+              ) : (
+               <div className="emp-ph ini">{initials(e.name)}</div>
+              )}
+              <div className="emp-name">{e.name}</div>
+              <div className="emp-oid">
+               ID <b>{e.employeeId || "—"}</b> · {e.companyName || "—"}
+              </div>
+              <div className="emp-rcs">
+               {e.jobTitle && <span className="emp-rc">{e.jobTitle}</span>}
+               {e.group && <span className="emp-rc">{e.group}</span>}
+              </div>
+              <div className="emp-fv">
+               <CalendarDays /> joined {formatDate(e.joiningDate)}
+              </div>
+              <div className="emp-val">
+               <div className="emp-vt">
+                <span>{e.nationality || "—"}</span>
+                <b className={statusText[e.status] ?? "emp-gy"}>
+                 {e.status.replace(/_/g, " ").toLowerCase().replace(/^\w/, (c) => c.toUpperCase())}
+                </b>
+               </div>
+              </div>
+             </div>
+
+             {/* back */}
+             <div className="emp-face emp-back">
+              <h5>{e.name}</h5>
+              <div className="emp-sb">
+               {e.jobTitle} · {e.group}
+              </div>
+              <div className="emp-ci">
+               <b>Employee ID / Iqama</b>
+               <span>{e.employeeId || "—"}</span> · <span>{e.idNumber || "—"}</span>
+              </div>
+              <div className="emp-ci">
+               <b>DACO ID</b>
+               <span>{e.dacoId || "—"}</span>
+              </div>
+              <div className="emp-ci">
+               <b>Contact</b>
+               <span>{e.phoneNumber || "—"}</span>
+               {e.email && (
+                <>
+                 <br />
+                 <span>{e.email}</span>
+                </>
+               )}
+              </div>
+              {remark ? (
+               <div className="emp-ci rm" title={remark}>
+                <b>Remark</b>
+                {remark}
+               </div>
+              ) : (
+               <div className="emp-ci">
+                <b>Company</b>
+                {e.companyName || "—"}
+               </div>
+              )}
+              <div className="emp-go">Full details →</div>
+             </div>
+            </div>
+           </div>
+           {/* action button – outside the flip so it works on both sides */}
+           <div className="emp-act">{renderActions(e)}</div>
+          </div>
+         );
+        })}
        </div>
-      }
-     />
+       <p className="emp-hint">
+        {canHover
+         ? "Hover a card to turn it over; click it for full details. Use ⋯ for actions and to add a photo."
+         : "Tap a card to turn it over, tap again for full details. Use ⋯ for actions and to add a photo."}
+       </p>
+      </>
+     )}
+
+     {/* pagination */}
+     <div className="flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground">
+      <span>
+       Showing{" "}
+       <span className="font-semibold text-foreground">
+        {filtered.length ? (pageSize === 0 ? 1 : (safePage - 1) * pageSize + 1) : 0}–
+        {pageSize === 0 ? filtered.length : Math.min(safePage * pageSize, filtered.length)}
+       </span>{" "}
+       of {filtered.length}
+      </span>
+      {pageSize !== 0 && totalPages > 1 && (
+       <nav className="flex flex-wrap items-center gap-1.5" aria-label="Pages">
+        <Button variant="outline" size="sm" className="h-8 text-xs" disabled={safePage === 1} onClick={() => setPage(safePage - 1)}>
+         ‹ Prev
+        </Button>
+        {pageNums(safePage, totalPages).map((n, i) =>
+         n === "…" ? (
+          <span key={`dots-${i}`} className="px-1">…</span>
+         ) : (
+          <Button
+           key={n}
+           size="sm"
+           variant={n === safePage ? "default" : "outline"}
+           className="h-8 min-w-8 px-2 text-xs"
+           aria-current={n === safePage ? "page" : undefined}
+           onClick={() => setPage(n)}
+          >
+           {n}
+          </Button>
+         ),
+        )}
+        <Button variant="outline" size="sm" className="h-8 text-xs" disabled={safePage === totalPages} onClick={() => setPage(safePage + 1)}>
+         Next ›
+        </Button>
+       </nav>
+      )}
+     </div>
     </div>
-   </div>
+   ) : (
+    <>
+     {/* Table */}
+     <div className="border rounded-xl shadow-sm bg-card overflow-hidden">
+      <div className="w-full overflow-x-auto">
+       <DataTable<IEmployee>
+        data={paginated}
+        columns={columns}
+        rowKey={(e) => e._id}
+        search={search}
+        onSearchChange={(v) => {
+         setSearch(v);
+         resetPage();
+        }}
+        searchPlaceholder="Search name, ID, iqama, position, department, remark…"
+        filterValue={statusFilter}
+        onFilterChange={(v) => {
+         setStatusFilter(v);
+         resetPage();
+        }}
+        filterOptions={statusFilterOptions}
+        filterPlaceholder="All statuses"
+        page={page}
+        pageSize={pageSize === 0 ? filtered.length || 1 : pageSize}
+        total={filtered.length}
+        onPageChange={setPage}
+        emptyMessage="No employees match these filters"
+        actions={
+         <div className="flex items-center gap-2">
+          <Button
+           variant="outline"
+           size="sm"
+           onClick={exportExcel}
+           className="h-8 text-xs"
+          >
+           <Download className="h-3.5 w-3.5 mr-1.5" /> Excel
+          </Button>
+          <Button
+           variant="outline"
+           size="sm"
+           onClick={exportPDF}
+           className="h-8 text-xs"
+          >
+           <FileText className="h-3.5 w-3.5 mr-1.5" /> PDF
+          </Button>
+         </div>
+        }
+       />
+      </div>
+     </div>
+    </>
+   )}
+   {/* >>>>>>>>>> END NEW <<<<<<<<<< */}
   </div>
  );
 }
