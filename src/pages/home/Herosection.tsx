@@ -2,33 +2,38 @@ import Autoplay from "embla-carousel-autoplay";
 import useEmblaCarousel from "embla-carousel-react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
+import safari from "../../assets/imgs/safari bg.png";
 
-const carouselImages = [
-  "https://pbs.twimg.com/media/GMSGUTUX0AAHqC7?format=jpg&name=medium",
-  // "https://kfia.sa/-/media/Project/Daco-Digital-Channels/KFIA/Driving-Directions-Banner.jpg?h=418&iar=0&w=1120&hash=934B8B07F45C7313C4E84754B4E88ECA",
-  "https://i.ytimg.com/vi/a6L9xA-WPag/maxresdefault.jpg",
-  // bg,
-  "https://afm-div.com/wp-content/uploads/2026/10/Dammam-Airport-Excellence-Portal-at-Sunrise.png",
-  // "https://mahabub2030.github.io/KFIAPROJICET/img/Nabatat_BG.jpg",
-  // "https://alwofod.sa/wp-content/uploads/2024/02/Receiving-passengers.jpg",
+// Edit images and text here
+const slides = [
+  {
+    image: safari,
+    title: "",
+    subtitle: "Grounds & Landscaping Management System",
+    message: "Building greener spaces with quality, safety and teamwork",
+  },
+  {
+    image:
+      "https://afm-div.com/wp-content/uploads/2026/10/Dammam-Airport-Excellence-Portal-at-Sunrise.png",
+    title: "Welcome to Dammam",
+    subtitle: "King Fahd International Airport",
+    message: "Keeping our airport landscape clean, green and welcoming",
+  },
 ];
 
+const arrowClass =
+  "absolute top-1/2 -translate-y-1/2 z-20 flex h-8 w-8 md:h-9 md:w-9 items-center justify-center rounded-full bg-black/40 text-white backdrop-blur-md transition-all hover:bg-black/70 hover:scale-105 active:scale-95 border border-white/20";
+
 export default function Herosections() {
-  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: false }, [
+  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true }, [
     Autoplay({ delay: 4000, stopOnInteraction: false }),
   ]);
   const [selectedIndex, setSelectedIndex] = useState(0);
 
-  const scrollPrev = useCallback(
-    () => emblaApi && emblaApi.scrollPrev(),
-    [emblaApi],
-  );
-  const scrollNext = useCallback(
-    () => emblaApi && emblaApi.scrollNext(),
-    [emblaApi],
-  );
+  const scrollPrev = useCallback(() => emblaApi?.scrollPrev(), [emblaApi]);
+  const scrollNext = useCallback(() => emblaApi?.scrollNext(), [emblaApi]);
   const scrollTo = useCallback(
-    (index: number) => emblaApi && emblaApi.scrollTo(index),
+    (index: number) => emblaApi?.scrollTo(index),
     [emblaApi],
   );
 
@@ -41,76 +46,127 @@ export default function Herosections() {
     if (!emblaApi) return;
     onSelect();
     emblaApi.on("select", onSelect);
+    return () => {
+      emblaApi.off("select", onSelect);
+    };
   }, [emblaApi, onSelect]);
 
   return (
-    <main className="relative w-full h-[120vh] min-h-[600px] max-h-[300px] overflow-hidden bg-black text-white">
-      {/* Half Screen Embla Viewport */}
-      <div className="h-full w-full overflow-hidden" ref={emblaRef}>
-        <div className="flex h-full w-full">
-          {carouselImages.map((src, index) => (
-            <div
-              key={index}
-              className="relative h-full w-full flex-[0_0_100%] min-w-0"
-            >
-              {/* Image filling 100% of the half-screen container */}
-              <img
-                src={src}
-                alt={`Slide ${index + 1}`}
-                className="h-full w-full object-cover object-center"
-                loading={index === 0 ? "eager" : "lazy"}
-              />
+    <section className="w-full">
+      <style>{`
+        @keyframes wordUp {
+          from { opacity: 0; transform: translateY(16px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+      `}</style>
 
-              {/* Dark Overlay for Text Legibility */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/40" />
+      {/* Banner */}
+      <div className="relative w-full h-[35vh] min-h-[220px] overflow-hidden bg-black text-white">
+        <div className="h-full w-full overflow-hidden" ref={emblaRef}>
+          <div className="flex h-full">
+            {slides.map((slide, index) => {
+              const isActive = selectedIndex === index;
+              const textAnimation = isActive
+                ? "translate-y-0 opacity-100"
+                : "translate-y-6 opacity-0";
 
-              {/* Hero Overlay Content */}
-              <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center">
-                <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight drop-shadow-md">
-                  WELCOME TO SAFARI GROUP GROUNDS & LANDSCAPING (EMS)
-                </h1>
-                <p className="mt-2 text-md sm:text-base md:text-lg text-gray-200 max-w-xl drop-shadow">
-                  Grounds &amp; Landscaping Management System (kfia daco
-                  m-319-2025)
-                </p>
-              </div>
-            </div>
+              return (
+                <div
+                  key={slide.title}
+                  className="relative h-full min-w-0 flex-[0_0_100%] overflow-hidden"
+                >
+                  {/* Blurred background */}
+                  <img
+                    src={slide.image}
+                    alt=""
+                    aria-hidden="true"
+                    className="absolute inset-0 h-full w-full scale-110 object-cover blur-xl"
+                  />
+
+                  {/* Full image with slow zoom */}
+                  <img
+                    src={slide.image}
+                    alt={slide.title}
+                    className={`relative h-full w-full object-contain transition-transform duration-[4000ms] ease-out ${
+                      isActive ? "scale-105" : "scale-100"
+                    }`}
+                    loading={index === 0 ? "eager" : "lazy"}
+                  />
+
+                  {/* Animated text on image */}
+                  <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-6 pb-8 pt-8 text-center">
+                    <h2
+                      className={`text-lg font-bold drop-shadow-md transition-all delay-200 duration-700 sm:text-2xl ${textAnimation}`}
+                    >
+                      {slide.title}
+                    </h2>
+                    <p
+                      className={`text-xs text-gray-200 drop-shadow transition-all delay-500 duration-700 sm:text-sm ${textAnimation}`}
+                    >
+                      {slide.subtitle}
+                    </p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Navigation arrows */}
+        <button
+          type="button"
+          onClick={scrollPrev}
+          aria-label="Previous Slide"
+          className={`${arrowClass} left-4`}
+        >
+          <ChevronLeft className="h-5 w-5" />
+        </button>
+
+        <button
+          type="button"
+          onClick={scrollNext}
+          aria-label="Next Slide"
+          className={`${arrowClass} right-4`}
+        >
+          <ChevronRight className="h-5 w-5" />
+        </button>
+
+        {/* Pagination dots */}
+        <div className="absolute bottom-3 left-0 right-0 z-20 flex justify-center gap-2">
+          {slides.map((slide, i) => (
+            <button
+              type="button"
+              key={slide.title}
+              onClick={() => scrollTo(i)}
+              aria-label={`Go to slide ${i + 1}`}
+              className={`h-2 rounded-full transition-all duration-300 ${
+                selectedIndex === i
+                  ? "w-6 bg-white"
+                  : "w-2 bg-white/40 hover:bg-white/70"
+              }`}
+            />
           ))}
         </div>
       </div>
 
-      {/* Navigation Arrows */}
-      <button
-        onClick={scrollPrev}
-        aria-label="Previous Slide"
-        className="absolute left-4 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 md:h-10 md:w-10 items-center justify-center rounded-full bg-black/40 text-white backdrop-blur-md transition-all hover:bg-black/70 hover:scale-105 active:scale-95 border border-white/20"
-      >
-        <ChevronLeft className="h-5 w-5" />
-      </button>
-
-      <button
-        onClick={scrollNext}
-        aria-label="Next Slide"
-        className="absolute right-4 top-1/2 -translate-y-1/2 z-20 flex h-9 w-9 md:h-10 md:w-10 items-center justify-center rounded-full bg-black/40 text-white backdrop-blur-md transition-all hover:bg-black/70 hover:scale-105 active:scale-95 border border-white/20"
-      >
-        <ChevronRight className="h-5 w-5" />
-      </button>
-
-      {/* Bottom Floating Pagination Dots */}
-      <div className="absolute bottom-4 left-0 right-0 z-20 flex justify-center gap-2">
-        {carouselImages.map((_, i) => (
-          <button
-            key={i}
-            onClick={() => scrollTo(i)}
-            aria-label={`Go to slide ${i + 1}`}
-            className={`h-2 rounded-full transition-all duration-300 ${
-              selectedIndex === i
-                ? "w-6 bg-white"
-                : "w-2 bg-white/40 hover:bg-white/70"
-            }`}
-          />
-        ))}
+      {/* Text-only animation box below the banner */}
+      <div className="w-full bg-gradient-to-r from-sky-900 via-sky-700 to-emerald-700 px-6 py-4 text-center text-white">
+        {/* The key restarts the animation on every slide change */}
+        <p
+          key={selectedIndex}
+          className="flex flex-wrap justify-center gap-x-2 text-base font-semibold sm:text-xl"
+        >
+          {slides[selectedIndex].message.split(" ").map((word, i) => (
+            <span
+              key={i}
+              className="inline-block animate-[wordUp_0.6s_ease-out_both]"
+              style={{ animationDelay: `${i * 0.12}s` }}
+            >
+              {word}
+            </span>
+          ))}
+        </p>
       </div>
-    </main>
+    </section>
   );
 }
