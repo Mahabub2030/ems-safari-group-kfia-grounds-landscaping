@@ -85,14 +85,11 @@ export default function Herosections() {
                     className="absolute inset-0 h-full w-full scale-110 object-cover blur-xl"
                   />
 
-                  {/* Full image with slow zoom */}
-                  {/* Full image with slow zoom */}
+                  {/* Full image */}
                   <img
                     src={slide.image}
                     alt={slide.title}
-                    className={`relative h-full w-full ${slide.fit} transition-transform duration-[4000ms] ease-out ${
-                      isActive ? "scale-105" : "scale-100"
-                    }`}
+                    className={`relative h-full w-full ${slide.fit}`}
                     loading={index === 0 ? "eager" : "lazy"}
                   />
 
