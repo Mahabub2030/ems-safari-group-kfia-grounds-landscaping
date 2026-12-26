@@ -11,11 +11,8 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-<<<<<<< HEAD
 import employeesJson from "@/data/employees.json";
 import { USE_MOCK } from "@/hooks/useEmployees";
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
 import { useGetAllEmployeesQuery } from "@/redux/features/employees/employees.api";
 import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
@@ -64,6 +61,9 @@ import {
 /*  Types                                                                      */
 /* -------------------------------------------------------------------------- */
 
+// Import these from your own types file instead if you already export them:
+// import type { IEmployee, EMPLOYEE_STATUS } from "@/types/employee.type";
+
 export type EMPLOYEE_STATUS = "ACTIVE" | "INACTIVE" | "ON_LEAVE" | "TERMINATED";
 
 export interface IEmployee {
@@ -100,12 +100,8 @@ interface IEmployeesResponse {
 
 /* -------------------------------------------------------------------------- */
 /*  Data source                                                                */
-/*  Data now comes ONLY from the API:                                          */
-/*  GET http://localhost:5000/api/v1/employees/all-Employee                    */
-/*  (set the URL in src/redux/features/employees/employees.api.ts)             */
 /* -------------------------------------------------------------------------- */
 
-<<<<<<< HEAD
 // USE_MOCK = true  -> read from src/data/employees.json (no backend needed)
 // USE_MOCK = false -> read from the API (useGetAllEmployeesQuery)
 // USE_MOCK comes from "@/hooks/useEmployees": ONE switch for the list page AND the details page.
@@ -138,8 +134,6 @@ const MOCK_RESPONSE: IEmployeesResponse = {
   },
 };
 
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
 // If your backend paginates (usually 10 per page), ask for everything.
 // Change the param name to match your API (limit, pageSize, per_page...).
 // If the hook takes no arguments, set this to undefined.
@@ -192,7 +186,8 @@ const initials = (name: string) =>
     .join("")
     .toUpperCase();
 
-// status text colour on the card (green / amber / red)
+/* >>>>>>>>>> NEW: employee card helpers <<<<<<<<<< */
+// status text colour on the card (same idea as the dashboard: green / amber / red)
 const statusText: Record<string, string> = {
   ACTIVE: "emp-ok",
   ON_LEAVE: "emp-am",
@@ -200,7 +195,8 @@ const statusText: Record<string, string> = {
   INACTIVE: "emp-gy",
 };
 
-/* Flip-card style (scoped with the emp- prefix). */
+/* Flip-card style copied from the Fleet Dashboard "Operators" cards.
+   Plain CSS (scoped with the emp- prefix) so it looks the same whatever your Tailwind setup is. */
 const EMP_CARD_CSS = `
 .emp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
 .emp-wrap{position:relative}
@@ -236,17 +232,12 @@ const EMP_CARD_CSS = `
 @media(max-width:600px){.emp-grid{grid-template-columns:minmax(0,1fr)}}
 `;
 
-<<<<<<< HEAD
 /* >>>>>>>>>> NEW: employee photos (helpers live in @/hooks/employeePhotos) <<<<<<<<<< */
 const keyify = (v: unknown) =>
   String(v ?? "")
     .toLowerCase()
     .replace(/[^a-z0-9]/g, "");
 /* >>>>>>>>>> END NEW <<<<<<<<<< */
-=======
-// photo helpers live in @/hooks/employeePhotos
-const keyify = (v: unknown) => String(v ?? "").toLowerCase().replace(/[^a-z0-9]/g, "");
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
 
 /** 1 2 3 4 5 … 25  |  1 … 11 [12] 13 … 25  |  1 … 21 22 23 24 25 */
 const pageNums = (cur: number, pages: number): (number | "…")[] => {
@@ -257,6 +248,7 @@ const pageNums = (cur: number, pages: number): (number | "…")[] => {
   if (cur >= pages - 3) return [1, "…", ...range(pages - 4, pages)];
   return [1, "…", cur - 1, cur, cur + 1, "…", pages];
 };
+/* >>>>>>>>>> END NEW <<<<<<<<<< */
 
 /** Case/space-insensitive key so "labor" and "Labor" are treated as the same value. */
 const norm = (s?: string | null) => (s ?? "").trim().toLowerCase();
@@ -281,18 +273,11 @@ const buildOptions = (values: (string | null | undefined)[]) => {
     .sort((a, b) => a.label.localeCompare(b.label));
 };
 
-/** Accepts `[...]`, `{ data: [...] }`, `{ data: { data: [...] } }`, `{ data: { employees: [...] } }` or `{ employees: [...] }`. */
+/** Accepts either `{ data: [...] }` or a bare `[...]` array. */
 const extractEmployees = (payload: unknown): IEmployee[] => {
   if (Array.isArray(payload)) return payload as IEmployee[];
-<<<<<<< HEAD
   const data = (payload as IEmployeesResponse | undefined)?.data;
   return Array.isArray(data) ? data : [];
-=======
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const p = payload as any;
-  const list = p?.data?.data ?? p?.data?.employees ?? p?.data ?? p?.employees;
-  return Array.isArray(list) ? list : [];
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
 };
 
 /* -------------------------------------------------------------------------- */
@@ -303,7 +288,6 @@ export default function Employees() {
   // API shape:
   // { statusCode, success, message, meta: { page, limit, total, totalPage }, data: IEmployee[] }
   const {
-<<<<<<< HEAD
     data: apiResponse,
     isLoading: apiLoading,
     isError: apiError,
@@ -335,46 +319,11 @@ export default function Employees() {
   const [pageSize, setPageSize] = useState(10); // 0 = show all
   const [page, setPage] = useState(1);
   /* >>>>>>>>>> NEW: photos state <<<<<<<<<< */
-=======
-    data: response,
-    isLoading,
-    isError,
-    error,
-    refetch,
-  } = useGetAllEmployeesQuery(FETCH_ARGS as never) as {
-    data?: IEmployeesResponse | IEmployee[];
-    isLoading: boolean;
-    isError: boolean;
-    error?: unknown;
-    refetch: () => void;
-  };
-
-  const employees: IEmployee[] = useMemo(
-    () => extractEmployees(response),
-    [response],
-  );
-
-  const serverMeta = Array.isArray(response) ? undefined : response?.meta;
-  // True when the server has more rows than we received (server-side pagination).
-  const isPartial =
-    !!serverMeta && serverMeta.total > employees.length && employees.length > 0;
-
-  const [search, setSearch] = useState("");
-  const [statusFilter, setStatusFilter] = useState("all");
-  const [groupFilter, setGroupFilter] = useState("all");
-  const [positionFilter, setPositionFilter] = useState("all");
-  const [companyFilter, setCompanyFilter] = useState("all");
-  const [pageSize, setPageSize] = useState(10); // 0 = show all
-  const [page, setPage] = useState(1);
-
-  /* ----- photos ----- */
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
   const [photos, setPhotos] = useState<Record<string, string>>({});
   const photoTarget = useRef<IEmployee | null>(null); // employee chosen in the ⋯ menu
   const onePhotoInput = useRef<HTMLInputElement>(null);
   const bulkPhotoInput = useRef<HTMLInputElement>(null);
   useEffect(() => {
-<<<<<<< HEAD
     loadPhotos()
       .then(setPhotos)
       .catch(() => {
@@ -390,25 +339,12 @@ export default function Employees() {
       return localStorage.getItem("employees-view") === "table"
         ? "table"
         : "cards";
-=======
-    loadPhotos().then(setPhotos).catch(() => { /* private mode etc. – photos just won't be remembered */ });
-  }, []);
-  const photoOf = (e: IEmployee) => photos[photoKey(e)] || e.images?.[0] || "";
-
-  const [flippedId, setFlippedId] = useState<string | null>(null); // touch screens: 1st tap turns the card, 2nd opens it
-
-  /* ----- cards / table switch (remembered in this browser) ----- */
-  const [view, setViewState] = useState<"cards" | "table">(() => {
-    try {
-      return localStorage.getItem("employees-view") === "table" ? "table" : "cards";
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     } catch {
       return "cards";
     }
   });
   const setView = (v: "cards" | "table") => {
     setViewState(v);
-<<<<<<< HEAD
     try {
       localStorage.setItem("employees-view", v);
     } catch {
@@ -416,28 +352,18 @@ export default function Employees() {
     }
   };
   /* >>>>>>>>>> END NEW <<<<<<<<<< */
-=======
-    try { localStorage.setItem("employees-view", v); } catch { /* ignore */ }
-  };
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
 
   /* ----- Action Handlers ----- */
 
   const handleViewDetails = (employee: IEmployee) => {
-<<<<<<< HEAD
     // toast.info(`Viewing details for ${employee.name}`);
     // Open View Modal or Navigate to route
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     window.location.href = `/EmployeeDetails/${employee._id}`;
   };
 
   const handleEdit = (employee: IEmployee) => {
-<<<<<<< HEAD
     // toast.info(`Editing employee ${employee.name}`);
 
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     window.location.href = `/EmployeeDetails/${employee._id}`;
   };
 
@@ -454,46 +380,30 @@ export default function Employees() {
     }
   };
 
-<<<<<<< HEAD
   /* >>>>>>>>>> NEW: the action button, shared by the table and the cards <<<<<<<<<< */
-=======
-  /* ----- photo actions ----- */
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
   const rememberPhotos = async (items: [string, string][]) => {
     setPhotos((p) => ({ ...p, ...Object.fromEntries(items) }));
     try {
       await savePhotos(items);
     } catch {
-<<<<<<< HEAD
       toast.error(
         "Photo shown, but this browser could not save it for next time",
       );
-=======
-      toast.error("Photo shown, but this browser could not save it for next time");
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     }
   };
 
   const addOnePhoto = async (file?: File) => {
     const e = photoTarget.current;
     if (!file || !e) return;
-<<<<<<< HEAD
     if (!file.type.startsWith("image/"))
       return void toast.error("Please choose an image (JPG, PNG, WEBP)");
-=======
-    if (!file.type.startsWith("image/")) return void toast.error("Please choose an image (JPG, PNG, WEBP)");
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     try {
       await rememberPhotos([[photoKey(e), await toPhoto(file)]]);
       toast.success(`Photo updated for ${e.name}`);
     } catch (err) {
-<<<<<<< HEAD
       toast.error(
         `Could not use this picture: ${err instanceof Error ? err.message : "error"}`,
       );
-=======
-      toast.error(`Could not use this picture: ${err instanceof Error ? err.message : "error"}`);
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     }
   };
 
@@ -513,7 +423,6 @@ export default function Employees() {
     for (const f of Array.from(files)) {
       const base = f.name.replace(/\.[^.]+$/, "");
       const emp = lookup.get(keyify(base));
-<<<<<<< HEAD
       if (!emp) {
         unmatched.push(f.name);
         continue;
@@ -536,23 +445,10 @@ export default function Employees() {
             ? ` – no employee for: ${unmatched.slice(0, 4).join(", ")}${unmatched.length > 4 ? " …" : ""}`
             : "") +
           (bad ? ` · ${bad} not readable as image` : ""),
-=======
-      if (!emp) { unmatched.push(f.name); continue; }
-      try { items.push([photoKey(emp), await toPhoto(f)]); } catch { bad++; }
-    }
-    if (items.length) await rememberPhotos(items);
-    if (items.length) toast.success(`${items.length} photo${items.length > 1 ? "s" : ""} added`);
-    if (unmatched.length || bad)
-      toast.error(
-        `${unmatched.length + bad} file(s) not used` +
-        (unmatched.length ? ` – no employee for: ${unmatched.slice(0, 4).join(", ")}${unmatched.length > 4 ? " …" : ""}` : "") +
-        (bad ? ` · ${bad} not readable as image` : ""),
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
       );
   };
 
   const removePhoto = async (e: IEmployee) => {
-<<<<<<< HEAD
     setPhotos((p) => {
       const n = { ...p };
       delete n[photoKey(e)];
@@ -566,14 +462,6 @@ export default function Employees() {
     toast.success(`Photo removed for ${e.name}`);
   };
 
-=======
-    setPhotos((p) => { const n = { ...p }; delete n[photoKey(e)]; return n; });
-    try { await deletePhoto(photoKey(e)); } catch { /* ignore */ }
-    toast.success(`Photo removed for ${e.name}`);
-  };
-
-  /* ----- the action button, shared by the table and the cards ----- */
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
   const renderActions = (e: IEmployee) => (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
@@ -622,17 +510,11 @@ export default function Employees() {
       </DropdownMenuContent>
     </DropdownMenu>
   );
-<<<<<<< HEAD
   /* >>>>>>>>>> END NEW <<<<<<<<<< */
 
   const canHover =
     typeof window !== "undefined" &&
     !!window.matchMedia?.("(hover:hover)").matches;
-=======
-
-  const canHover =
-    typeof window !== "undefined" && !!window.matchMedia?.("(hover:hover)").matches;
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
   const onCardClick = (e: IEmployee) => {
     if (!canHover && flippedId !== e._id) return setFlippedId(e._id);
     handleViewDetails(e);
@@ -673,10 +555,7 @@ export default function Employees() {
     };
   }, [employees]);
 
-<<<<<<< HEAD
   /* >>>>>>>>>> CHANGED: card style (gradient, round icon, % of all records) <<<<<<<<<< */
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
   const pct = (n: number) => {
     if (!employees.length || !n) return "0%";
     const p = Math.round((n / employees.length) * 100);
@@ -685,7 +564,6 @@ export default function Employees() {
 
   const statCards = [
     {
-<<<<<<< HEAD
       label: "Total Employees",
       value: stats.total,
       hint: "Excluding inactive",
@@ -891,188 +769,6 @@ export default function Employees() {
 
   const columns: Column<IEmployee>[] = [
     /* >>>>>>>>>> CHANGED: "#" column shows "--" for INACTIVE employees <<<<<<<<<< */
-=======
-      label: "Total Employees", value: stats.total, hint: "Excluding inactive", badge: pct(stats.total),
-      icon: Users, filter: "all",
-      card: "to-primary/10 border-primary/15 border-b-primary/30",
-      iconBg: "bg-primary", badgeColor: "text-primary",
-    },
-    {
-      label: "Active", value: stats.active, hint: "Currently working", badge: pct(stats.active),
-      icon: UserCheck, filter: "ACTIVE",
-      card: "to-emerald-500/10 border-emerald-500/15 border-b-emerald-500/40",
-      iconBg: "bg-emerald-500", badgeColor: "text-emerald-600 dark:text-emerald-400",
-    },
-    {
-      label: "On Vacation", value: stats.onLeave, hint: "Currently on leave", badge: pct(stats.onLeave),
-      icon: Plane, filter: "ON_LEAVE",
-      card: "to-amber-500/10 border-amber-500/15 border-b-amber-500/40",
-      iconBg: "bg-amber-500", badgeColor: "text-amber-600 dark:text-amber-400",
-    },
-    {
-      label: "Inactive", value: stats.inactive, hint: "Not counted in total", badge: pct(stats.inactive),
-      icon: UserX, filter: "INACTIVE",
-      card: "to-slate-500/10 border-slate-500/15 border-b-slate-500/40",
-      iconBg: "bg-slate-500", badgeColor: "text-slate-600 dark:text-slate-400",
-    },
-  ];
-
-  /* ----- filtering ----- */
-
-  const filtered = useMemo(() => {
-    const q = search.trim().toLowerCase();
-
-    return employees.filter((e) => {
-      const haystack = [
-        e.name,
-        e.email,
-        String(e.employeeId ?? ""),
-        e.idNumber,
-        e.dacoId,
-        e.jobTitle,
-        e.group,
-        e.companyName,
-        e.nationality,
-        e.workLocation,
-        e.phoneNumber,
-        cleanRemark(e.remark),
-      ]
-        .filter(Boolean)
-        .join(" ")
-        .toLowerCase();
-
-      return (
-        (!q || haystack.includes(q)) &&
-        (statusFilter === "all" || e.status === statusFilter) &&
-        (groupFilter === "all" || norm(e.group) === groupFilter) &&
-        (positionFilter === "all" || norm(e.jobTitle) === positionFilter) &&
-        (companyFilter === "all" || norm(e.companyName) === companyFilter)
-      );
-    });
-  }, [
-    employees,
-    search,
-    statusFilter,
-    groupFilter,
-    positionFilter,
-    companyFilter,
-  ]);
-
-  /* ----- serial numbers (INACTIVE employees are skipped and show "--") ----- */
-  // Numbers the whole filtered list (not just this page), so page 2 continues
-  // from where page 1 ended. Inactive employees get no number.
-  const serialMap = useMemo(() => {
-    const map = new Map<string, number>();
-    let n = 0;
-    filtered.forEach((e) => {
-      if (e.status !== "INACTIVE") map.set(e._id, ++n);
-    });
-    return map;
-  }, [filtered]);
-
-  /* ----- pagination (slices `filtered`, not the raw list) ----- */
-
-  const paginated = useMemo(() => {
-    if (pageSize === 0) return filtered;
-    return filtered.slice((page - 1) * pageSize, page * pageSize);
-  }, [filtered, page, pageSize]);
-
-  const resetPage = () => setPage(1);
-  const totalPages =
-    pageSize === 0 ? 1 : Math.max(1, Math.ceil(filtered.length / pageSize));
-  const safePage = Math.min(page, totalPages);
-
-  /* ----- exports (always export the filtered set, not just this page) ----- */
-
-  const exportExcel = () => {
-    if (!filtered.length) {
-      toast.error("Nothing to export with these filters");
-      return;
-    }
-
-    const rows = filtered.map((e) => ({
-      "Employee ID": e.employeeId,
-      "ID / Iqama": e.idNumber,
-      "DACO ID": e.dacoId ?? "",
-      Name: e.name,
-      Email: e.email ?? "",
-      Phone: e.phoneNumber ?? "",
-      Gender: e.gender ?? "",
-      Position: e.jobTitle,
-      Department: e.group,
-      Company: e.companyName,
-      Nationality: e.nationality,
-      "Work location": e.workLocation ?? "",
-      Status: e.status,
-      Remark: cleanRemark(e.remark),
-      "Joining date": formatDate(e.joiningDate),
-    }));
-
-    const worksheet = XLSX.utils.json_to_sheet(rows);
-    worksheet["!cols"] = Object.keys(rows[0]).map(() => ({ wch: 18 }));
-
-    const workbook = XLSX.utils.book_new();
-    XLSX.utils.book_append_sheet(workbook, worksheet, "Employees");
-    XLSX.writeFile(workbook, `employees-${Date.now()}.xlsx`);
-    toast.success(`Exported ${filtered.length} employees to Excel`);
-  };
-
-  const exportPDF = () => {
-    if (!filtered.length) {
-      toast.error("Nothing to export with these filters");
-      return;
-    }
-
-    const doc = new jsPDF("landscape");
-    doc.setFontSize(14);
-    doc.text("Employee directory", 14, 15);
-    doc.setFontSize(9);
-    doc.text(
-      `${filtered.length} employees · generated ${formatDate(new Date())}`,
-      14,
-      21,
-    );
-
-    autoTable(doc, {
-      startY: 26,
-      head: [
-        [
-          "Emp ID",
-          "ID / Iqama",
-          "DACO ID",
-          "Name",
-          "Position",
-          "Department",
-          "Company",
-          "Nationality",
-          "Status",
-          "Remark",
-        ],
-      ],
-      body: filtered.map((e) => [
-        String(e.employeeId),
-        e.idNumber,
-        e.dacoId ?? "—",
-        e.name,
-        e.jobTitle,
-        e.group,
-        e.companyName,
-        e.nationality,
-        e.status.replace(/_/g, " "),
-        cleanRemark(e.remark) || "—",
-      ]),
-      styles: { fontSize: 8, cellPadding: 2 },
-      headStyles: { fillColor: [34, 34, 34] },
-    });
-
-    doc.save(`employees-${Date.now()}.pdf`);
-    toast.success(`Exported ${filtered.length} employees to PDF`);
-  };
-
-  /* ----- columns ----- */
-
-  const columns: Column<IEmployee>[] = [
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     {
       key: "sr",
       label: "#",
@@ -1085,10 +781,7 @@ export default function Employees() {
         );
       },
     },
-<<<<<<< HEAD
     /* >>>>>>>>>> END CHANGED <<<<<<<<<< */
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     {
       key: "employeeId",
       label: "Emp ID / Iqama",
@@ -1144,13 +837,9 @@ export default function Employees() {
       key: "group",
       label: "Department",
       render: (e) => (
-<<<<<<< HEAD
         <span className="text-xs font-medium min-w-[120px] block">
           {e.group}
         </span>
-=======
-        <span className="text-xs font-medium min-w-[120px] block">{e.group}</span>
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
       ),
     },
     {
@@ -1183,7 +872,6 @@ export default function Employees() {
     },
     ...(hasWorkLocation
       ? [
-<<<<<<< HEAD
           {
             key: "workLocation",
             label: "Work location",
@@ -1197,19 +885,6 @@ export default function Employees() {
             ),
           } as Column<IEmployee>,
         ]
-=======
-        {
-          key: "workLocation",
-          label: "Work location",
-          render: (e: IEmployee) => (
-            <div className="flex items-center gap-1.5 min-w-[110px]">
-              <MapPin className="h-3.5 w-3.5 text-muted-foreground shrink-0" />
-              <span className="text-xs truncate">{e.workLocation || "—"}</span>
-            </div>
-          ),
-        } as Column<IEmployee>,
-      ]
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
       : []),
     {
       key: "joiningDate",
@@ -1220,10 +895,7 @@ export default function Employees() {
         </span>
       ),
     },
-<<<<<<< HEAD
     /* >>>>>>>>>> CHANGED: remark shows the full sentence (wraps, no truncate) <<<<<<<<<< */
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     {
       key: "remark",
       label: "Remark",
@@ -1239,34 +911,23 @@ export default function Employees() {
         );
       },
     },
-<<<<<<< HEAD
     /* >>>>>>>>>> END CHANGED <<<<<<<<<< */
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     {
       key: "status",
       label: "Status",
       render: (e) => (
         <span
-<<<<<<< HEAD
           className={`text-[11px] px-2 py-0.5 rounded-full border font-semibold inline-block whitespace-nowrap ${
             statusBadge[e.status] ?? statusBadge.INACTIVE
           }`}
-=======
-          className={`text-[11px] px-2 py-0.5 rounded-full border font-semibold inline-block whitespace-nowrap ${statusBadge[e.status] ?? statusBadge.INACTIVE
-            }`}
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
         >
           {e.status.replace(/_/g, " ")}
         </span>
       ),
     },
-<<<<<<< HEAD
     /* ====================================================================== */
     /*  ACTION BUTTON COLUMN                                                  */
     /* ====================================================================== */
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     {
       key: "actions",
       label: "Actions",
@@ -1286,11 +947,6 @@ export default function Employees() {
   }
 
   if (isError) {
-<<<<<<< HEAD
-=======
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const status = (error as any)?.status;
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     return (
       <div className="p-6">
         <div className="rounded-xl border border-destructive/30 bg-destructive/5 p-6 text-center">
@@ -1298,25 +954,8 @@ export default function Employees() {
             The employee list could not load.
           </p>
           <p className="text-xs text-muted-foreground mt-1">
-<<<<<<< HEAD
             Check your connection and refresh the page.
           </p>
-=======
-            {status === "FETCH_ERROR"
-              ? "Cannot reach the server. Is it running on port 5000, and is CORS enabled?"
-              : status === 401 || status === 403
-                ? "Not authorised. Please log in again."
-                : `Server error ${status ?? ""}`}
-          </p>
-          <Button
-            variant="outline"
-            size="sm"
-            className="mt-3"
-            onClick={() => refetch()}
-          >
-            Try again
-          </Button>
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
         </div>
       </div>
     );
@@ -1327,7 +966,6 @@ export default function Employees() {
   return (
     <div className="space-y-4 p-4 md:p-6">
       <div>
-<<<<<<< HEAD
         <h1 className="text-2xl font-bold tracking-tight">
           Employee directory
         </h1>
@@ -1336,20 +974,11 @@ export default function Employees() {
             {filtered.length}
           </span>{" "}
           of {employees.length} employees
-=======
-        <h1 className="text-2xl font-bold tracking-tight">Employee directory</h1>
-        <p className="text-muted-foreground text-xs mt-0.5">
-          <span className="font-semibold text-foreground">{filtered.length}</span>{" "}
-          of {stats.total} employees
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
         </p>
       </div>
 
       {/* Summary cards */}
-<<<<<<< HEAD
       {/* >>>>>>>>>> CHANGED: employee card style <<<<<<<<<< */}
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         {statCards.map((c) => {
           const Icon = c.icon;
@@ -1364,7 +993,6 @@ export default function Employees() {
               }}
               className={`group text-left rounded-xl border border-b-[3px] bg-gradient-to-b from-card ${c.card} p-4 min-h-[92px] flex items-center gap-3.5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 ${selected ? "ring-2 ring-primary/50" : ""}`}
             >
-<<<<<<< HEAD
               <div
                 className={`h-11 w-11 rounded-full flex items-center justify-center shrink-0 text-white shadow-md transition-transform duration-200 group-hover:scale-105 ${c.iconBg}`}
               >
@@ -1385,24 +1013,11 @@ export default function Employees() {
                 <p className="text-[11px] text-muted-foreground mt-1.5 truncate">
                   {c.hint}
                 </p>
-=======
-              <div className={`h-11 w-11 rounded-full flex items-center justify-center shrink-0 text-white shadow-md transition-transform duration-200 group-hover:scale-105 ${c.iconBg}`}>
-                <Icon className="h-5 w-5" />
-              </div>
-              <div className="min-w-0 flex-1">
-                <p className="text-[13px] font-semibold leading-tight">{c.label}</p>
-                <div className="flex items-baseline justify-between gap-2 mt-1">
-                  <span className="text-3xl font-bold leading-none tracking-tight">{c.value}</span>
-                  <span className={`text-xs font-bold ${c.badgeColor}`}>{c.badge}</span>
-                </div>
-                <p className="text-[11px] text-muted-foreground mt-1.5 truncate">{c.hint}</p>
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
               </div>
             </button>
           );
         })}
       </div>
-<<<<<<< HEAD
       {/* >>>>>>>>>> END CHANGED <<<<<<<<<< */}
 
       {isPartial && (
@@ -1410,21 +1025,12 @@ export default function Employees() {
           Showing {employees.length} of {serverMeta?.total} employees. The
           server is paginating, so filters and exports only cover the loaded
           rows. Raise the limit in FETCH_ARGS to load everyone.
-=======
-
-      {isPartial && (
-        <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-xs text-amber-700 dark:text-amber-400">
-          Showing {employees.length} of {serverMeta?.total} employees. The server
-          is paginating, so filters and exports only cover the loaded rows. Raise
-          the limit in FETCH_ARGS to load everyone.
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
         </div>
       )}
 
       {/* Filter bar */}
       <div className="flex flex-wrap items-center justify-between gap-3 bg-card p-3 border rounded-xl shadow-sm">
         <div className="flex items-center gap-3 text-xs text-muted-foreground">
-<<<<<<< HEAD
           {/* >>>>>>>>>> NEW: Cards / Table switch <<<<<<<<<< */}
           <div className="inline-flex rounded-md border bg-background p-0.5">
             {(
@@ -1433,14 +1039,6 @@ export default function Employees() {
                 ["table", "Table", List],
               ] as const
             ).map(([v, label, Icon]) => (
-=======
-          {/* Cards / Table switch */}
-          <div className="inline-flex rounded-md border bg-background p-0.5">
-            {([
-              ["cards", "Cards", LayoutGrid],
-              ["table", "Table", List],
-            ] as const).map(([v, label, Icon]) => (
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
               <button
                 key={v}
                 type="button"
@@ -1452,13 +1050,8 @@ export default function Employees() {
               </button>
             ))}
           </div>
-<<<<<<< HEAD
           {/* >>>>>>>>>> END NEW <<<<<<<<<< */}
           {/* >>>>>>>>>> NEW: add many photos at once <<<<<<<<<< */}
-=======
-
-          {/* add many photos at once */}
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
           <Button
             variant="outline"
             size="sm"
@@ -1489,11 +1082,7 @@ export default function Employees() {
               ev.target.value = "";
             }}
           />
-<<<<<<< HEAD
           {/* >>>>>>>>>> END NEW <<<<<<<<<< */}
-=======
-
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
           <span>Rows per page</span>
           <Select
             value={String(pageSize)}
@@ -1579,11 +1168,7 @@ export default function Employees() {
         </div>
       </div>
 
-<<<<<<< HEAD
       {/* >>>>>>>>>> NEW: employee cards <<<<<<<<<< */}
-=======
-      {/* Employee cards / table */}
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
       {view === "cards" ? (
         <div className="space-y-4">
           {/* toolbar */}
@@ -1619,7 +1204,6 @@ export default function Employees() {
                   ))}
                 </SelectContent>
               </Select>
-<<<<<<< HEAD
               <Button
                 variant="outline"
                 size="sm"
@@ -1634,22 +1218,12 @@ export default function Employees() {
                 onClick={exportPDF}
                 className="h-8 text-xs"
               >
-=======
-              <Button variant="outline" size="sm" onClick={exportExcel} className="h-8 text-xs">
-                <Download className="h-3.5 w-3.5 mr-1.5" /> Excel
-              </Button>
-              <Button variant="outline" size="sm" onClick={exportPDF} className="h-8 text-xs">
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
                 <FileText className="h-3.5 w-3.5 mr-1.5" /> PDF
               </Button>
             </div>
           </div>
 
-<<<<<<< HEAD
           {/* cards – same style as the fleet dashboard flip cards */}
-=======
-          {/* cards – flip cards */}
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
           <style>{EMP_CARD_CSS}</style>
           {paginated.length === 0 ? (
             <div className="rounded-xl border bg-card p-10 text-center text-sm text-muted-foreground">
@@ -1676,7 +1250,6 @@ export default function Employees() {
                         <div className="emp-in">
                           {/* front */}
                           <div className="emp-face emp-front">
-<<<<<<< HEAD
                             <span className="emp-no">
                               {sr ? `#${sr}` : "#--"}
                             </span>
@@ -1708,37 +1281,15 @@ export default function Employees() {
                             <div className="emp-fv">
                               <CalendarDays /> joined{" "}
                               {formatDate(e.joiningDate)}
-=======
-                            <span className="emp-no">{sr ? `#${sr}` : "#--"}</span>
-                            {photoOf(e) ? (
-                              <img className="emp-ph" src={photoOf(e)} alt="" loading="lazy" />
-                            ) : (
-                              <div className="emp-ph ini">{initials(e.name)}</div>
-                            )}
-                            <div className="emp-name">{e.name}</div>
-                            <div className="emp-oid">
-                              ID <b>{e.employeeId || "—"}</b> · {e.companyName || "—"}
-                            </div>
-                            <div className="emp-rcs">
-                              {e.jobTitle && <span className="emp-rc">{e.jobTitle}</span>}
-                              {e.group && <span className="emp-rc">{e.group}</span>}
-                            </div>
-                            <div className="emp-fv">
-                              <CalendarDays /> joined {formatDate(e.joiningDate)}
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
                             </div>
                             <div className="emp-val">
                               <div className="emp-vt">
                                 <span>{e.nationality || "—"}</span>
                                 <b className={statusText[e.status] ?? "emp-gy"}>
-<<<<<<< HEAD
                                   {e.status
                                     .replace(/_/g, " ")
                                     .toLowerCase()
                                     .replace(/^\w/, (c) => c.toUpperCase())}
-=======
-                                  {e.status.replace(/_/g, " ").toLowerCase().replace(/^\w/, (c) => c.toUpperCase())}
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
                                 </b>
                               </div>
                             </div>
@@ -1752,12 +1303,8 @@ export default function Employees() {
                             </div>
                             <div className="emp-ci">
                               <b>Employee ID / Iqama</b>
-<<<<<<< HEAD
                               <span>{e.employeeId || "—"}</span> ·{" "}
                               <span>{e.idNumber || "—"}</span>
-=======
-                              <span>{e.employeeId || "—"}</span> · <span>{e.idNumber || "—"}</span>
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
                             </div>
                             <div className="emp-ci">
                               <b>DACO ID</b>
@@ -1807,7 +1354,6 @@ export default function Employees() {
             <span>
               Showing{" "}
               <span className="font-semibold text-foreground">
-<<<<<<< HEAD
                 {filtered.length
                   ? pageSize === 0
                     ? 1
@@ -1817,15 +1363,10 @@ export default function Employees() {
                 {pageSize === 0
                   ? filtered.length
                   : Math.min(safePage * pageSize, filtered.length)}
-=======
-                {filtered.length ? (pageSize === 0 ? 1 : (safePage - 1) * pageSize + 1) : 0}–
-                {pageSize === 0 ? filtered.length : Math.min(safePage * pageSize, filtered.length)}
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
               </span>{" "}
               of {filtered.length}
             </span>
             {pageSize !== 0 && totalPages > 1 && (
-<<<<<<< HEAD
               <nav
                 className="flex flex-wrap items-center gap-1.5"
                 aria-label="Pages"
@@ -1837,21 +1378,13 @@ export default function Employees() {
                   disabled={safePage === 1}
                   onClick={() => setPage(safePage - 1)}
                 >
-=======
-              <nav className="flex flex-wrap items-center gap-1.5" aria-label="Pages">
-                <Button variant="outline" size="sm" className="h-8 text-xs" disabled={safePage === 1} onClick={() => setPage(safePage - 1)}>
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
                   ‹ Prev
                 </Button>
                 {pageNums(safePage, totalPages).map((n, i) =>
                   n === "…" ? (
-<<<<<<< HEAD
                     <span key={`dots-${i}`} className="px-1">
                       …
                     </span>
-=======
-                    <span key={`dots-${i}`} className="px-1">…</span>
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
                   ) : (
                     <Button
                       key={n}
@@ -1865,7 +1398,6 @@ export default function Employees() {
                     </Button>
                   ),
                 )}
-<<<<<<< HEAD
                 <Button
                   variant="outline"
                   size="sm"
@@ -1873,9 +1405,6 @@ export default function Employees() {
                   disabled={safePage === totalPages}
                   onClick={() => setPage(safePage + 1)}
                 >
-=======
-                <Button variant="outline" size="sm" className="h-8 text-xs" disabled={safePage === totalPages} onClick={() => setPage(safePage + 1)}>
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
                   Next ›
                 </Button>
               </nav>
@@ -1934,10 +1463,7 @@ export default function Employees() {
           </div>
         </>
       )}
-<<<<<<< HEAD
       {/* >>>>>>>>>> END NEW <<<<<<<<<< */}
-=======
->>>>>>> 9b4b19a41f7cd0372e904eb13d61b7751974d302
     </div>
   );
 }
