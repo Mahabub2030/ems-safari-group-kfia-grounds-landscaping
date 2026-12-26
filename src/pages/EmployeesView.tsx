@@ -1,15 +1,6 @@
-"use client"; // needed in Next.js App Router (uses useState). Remove if you use plain React.
 
 import { useMemo, useState, useEffect } from "react";
 
-/* ------------------------------------------------------------------ *
- *  Employees view – same look as the Fleet Dashboard "Operators" view
- *  KPIs · Key Points · filters · flip cards · table · detail window
- *
- *  Use:  <EmployeesView employees={data} />
- *  Next.js:  app/employees/page.tsx  ->  export { default } from "./EmployeesView"
- *            (or fetch your API there and pass the list as `employees`)
- * ------------------------------------------------------------------ */
 
 export type Employee = {
   _id: string;
